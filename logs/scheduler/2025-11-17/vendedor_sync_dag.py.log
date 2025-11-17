@@ -11422,3 +11422,31 @@
 [2025-11-17T13:58:29.063+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:29.063+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-11-17T13:58:29.095+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:29.095+0000] {dag.py:4180} INFO - Setting next_dagrun for sync_vendedores_radar to None, run_after=None
 [2025-11-17T13:58:29.129+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vendedor_sync_dag.py took 0.253 seconds
+[2025-11-17T13:58:59.724+0000] {processor.py:186} INFO - Started process (PID=98750) to work on /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:58:59.726+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vendedor_sync_dag.py for tasks to queue
+[2025-11-17T13:58:59.728+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.728+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:58:59.809+0000] {processor.py:925} INFO - DAG(s) 'sync_vendedores_radar' retrieved from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:58:59.927+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.927+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:58:59.988+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.988+0000] {dag.py:4180} INFO - Setting next_dagrun for sync_vendedores_radar to None, run_after=None
+[2025-11-17T13:59:00.193+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vendedor_sync_dag.py took 0.495 seconds
+[2025-11-17T13:59:30.633+0000] {processor.py:186} INFO - Started process (PID=98753) to work on /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:59:30.636+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vendedor_sync_dag.py for tasks to queue
+[2025-11-17T13:59:30.642+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.642+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:59:30.713+0000] {processor.py:925} INFO - DAG(s) 'sync_vendedores_radar' retrieved from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T13:59:30.841+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.840+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:59:30.875+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.874+0000] {dag.py:4180} INFO - Setting next_dagrun for sync_vendedores_radar to None, run_after=None
+[2025-11-17T13:59:30.912+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vendedor_sync_dag.py took 0.303 seconds
+[2025-11-17T14:00:01.914+0000] {processor.py:186} INFO - Started process (PID=98756) to work on /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:01.917+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vendedor_sync_dag.py for tasks to queue
+[2025-11-17T14:00:01.921+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:01.920+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:02.032+0000] {processor.py:925} INFO - DAG(s) 'sync_vendedores_radar' retrieved from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:02.139+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:02.138+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:02.210+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:02.209+0000] {dag.py:4180} INFO - Setting next_dagrun for sync_vendedores_radar to None, run_after=None
+[2025-11-17T14:00:02.259+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vendedor_sync_dag.py took 0.367 seconds
+[2025-11-17T14:00:32.513+0000] {processor.py:186} INFO - Started process (PID=98759) to work on /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:32.516+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/vendedor_sync_dag.py for tasks to queue
+[2025-11-17T14:00:32.519+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.518+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:32.594+0000] {processor.py:925} INFO - DAG(s) 'sync_vendedores_radar' retrieved from /opt/airflow/dags/vendedor_sync_dag.py
+[2025-11-17T14:00:32.642+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.641+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:32.693+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.693+0000] {dag.py:4180} INFO - Setting next_dagrun for sync_vendedores_radar to None, run_after=None
+[2025-11-17T14:00:32.731+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/vendedor_sync_dag.py took 0.238 seconds

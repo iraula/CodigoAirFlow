@@ -11415,3 +11415,31 @@
 [2025-11-17T13:58:42.760+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:42.760+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-11-17T13:58:42.805+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:42.805+0000] {dag.py:4180} INFO - Setting next_dagrun for dbt_clickhouse_dag to 2025-11-16 00:00:00+00:00, run_after=2025-11-17 00:00:00+00:00
 [2025-11-17T13:58:42.837+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_clickhouse_dag.py took 0.280 seconds
+[2025-11-17T13:59:13.666+0000] {processor.py:186} INFO - Started process (PID=98751) to work on /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:13.669+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_clickhouse_dag.py for tasks to queue
+[2025-11-17T13:59:13.672+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:13.671+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:13.735+0000] {processor.py:925} INFO - DAG(s) 'dbt_clickhouse_dag' retrieved from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:13.840+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:13.840+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:59:13.921+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:13.921+0000] {dag.py:4180} INFO - Setting next_dagrun for dbt_clickhouse_dag to 2025-11-16 00:00:00+00:00, run_after=2025-11-17 00:00:00+00:00
+[2025-11-17T13:59:13.971+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_clickhouse_dag.py took 0.321 seconds
+[2025-11-17T13:59:44.372+0000] {processor.py:186} INFO - Started process (PID=98754) to work on /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:44.374+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_clickhouse_dag.py for tasks to queue
+[2025-11-17T13:59:44.378+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:44.376+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:44.446+0000] {processor.py:925} INFO - DAG(s) 'dbt_clickhouse_dag' retrieved from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T13:59:44.498+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:44.497+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:59:44.584+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:44.575+0000] {dag.py:4180} INFO - Setting next_dagrun for dbt_clickhouse_dag to 2025-11-16 00:00:00+00:00, run_after=2025-11-17 00:00:00+00:00
+[2025-11-17T13:59:44.642+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_clickhouse_dag.py took 0.286 seconds
+[2025-11-17T14:00:15.942+0000] {processor.py:186} INFO - Started process (PID=98757) to work on /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:15.944+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_clickhouse_dag.py for tasks to queue
+[2025-11-17T14:00:15.947+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:15.946+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:16.005+0000] {processor.py:925} INFO - DAG(s) 'dbt_clickhouse_dag' retrieved from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:16.060+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:16.060+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:16.131+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:16.131+0000] {dag.py:4180} INFO - Setting next_dagrun for dbt_clickhouse_dag to 2025-11-16 00:00:00+00:00, run_after=2025-11-17 00:00:00+00:00
+[2025-11-17T14:00:16.164+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_clickhouse_dag.py took 0.237 seconds
+[2025-11-17T14:00:46.660+0000] {processor.py:186} INFO - Started process (PID=98760) to work on /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:46.683+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_clickhouse_dag.py for tasks to queue
+[2025-11-17T14:00:46.691+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:46.690+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:47.021+0000] {processor.py:925} INFO - DAG(s) 'dbt_clickhouse_dag' retrieved from /opt/airflow/dags/dbt_clickhouse_dag.py
+[2025-11-17T14:00:47.231+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:47.231+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:47.487+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:47.487+0000] {dag.py:4180} INFO - Setting next_dagrun for dbt_clickhouse_dag to 2025-11-16 00:00:00+00:00, run_after=2025-11-17 00:00:00+00:00
+[2025-11-17T14:00:47.677+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_clickhouse_dag.py took 1.051 seconds

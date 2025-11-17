@@ -11422,3 +11422,31 @@
 [2025-11-17T13:58:29.041+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:29.041+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-11-17T13:58:29.084+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:29.084+0000] {dag.py:4180} INFO - Setting next_dagrun for airbyte_dbt_pipeline_por_etapas to None, run_after=None
 [2025-11-17T13:58:29.118+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dag_airbytes.py took 0.349 seconds
+[2025-11-17T13:58:59.695+0000] {processor.py:186} INFO - Started process (PID=98749) to work on /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:58:59.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dag_airbytes.py for tasks to queue
+[2025-11-17T13:58:59.703+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.703+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:58:59.814+0000] {processor.py:925} INFO - DAG(s) 'airbyte_dbt_pipeline_por_etapas' retrieved from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:58:59.870+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.870+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:58:59.925+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:58:59.925+0000] {dag.py:4180} INFO - Setting next_dagrun for airbyte_dbt_pipeline_por_etapas to None, run_after=None
+[2025-11-17T13:59:00.019+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dag_airbytes.py took 0.349 seconds
+[2025-11-17T13:59:30.602+0000] {processor.py:186} INFO - Started process (PID=98752) to work on /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:59:30.611+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dag_airbytes.py for tasks to queue
+[2025-11-17T13:59:30.614+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.614+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:59:30.703+0000] {processor.py:925} INFO - DAG(s) 'airbyte_dbt_pipeline_por_etapas' retrieved from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T13:59:30.835+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.834+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T13:59:30.879+0000] {logging_mixin.py:190} INFO - [2025-11-17T13:59:30.878+0000] {dag.py:4180} INFO - Setting next_dagrun for airbyte_dbt_pipeline_por_etapas to None, run_after=None
+[2025-11-17T13:59:30.933+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dag_airbytes.py took 0.382 seconds
+[2025-11-17T14:00:01.857+0000] {processor.py:186} INFO - Started process (PID=98755) to work on /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:01.861+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dag_airbytes.py for tasks to queue
+[2025-11-17T14:00:01.866+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:01.865+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:01.971+0000] {processor.py:925} INFO - DAG(s) 'airbyte_dbt_pipeline_por_etapas' retrieved from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:02.063+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:02.058+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:02.108+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:02.108+0000] {dag.py:4180} INFO - Setting next_dagrun for airbyte_dbt_pipeline_por_etapas to None, run_after=None
+[2025-11-17T14:00:02.173+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dag_airbytes.py took 0.336 seconds
+[2025-11-17T14:00:32.478+0000] {processor.py:186} INFO - Started process (PID=98758) to work on /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:32.481+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/Dag_airbytes.py for tasks to queue
+[2025-11-17T14:00:32.484+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.483+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:32.539+0000] {processor.py:925} INFO - DAG(s) 'airbyte_dbt_pipeline_por_etapas' retrieved from /opt/airflow/dags/Dag_airbytes.py
+[2025-11-17T14:00:32.595+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.595+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-17T14:00:32.623+0000] {logging_mixin.py:190} INFO - [2025-11-17T14:00:32.623+0000] {dag.py:4180} INFO - Setting next_dagrun for airbyte_dbt_pipeline_por_etapas to None, run_after=None
+[2025-11-17T14:00:32.658+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/Dag_airbytes.py took 0.195 seconds
