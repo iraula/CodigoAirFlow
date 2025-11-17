@@ -1,0 +1,1528 @@
+[2025-11-05T04:01:42.435+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-05T04:01:42.564+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T04:00:48.359824+00:00 [queued]>
+[2025-11-05T04:01:42.629+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T04:00:48.359824+00:00 [queued]>
+[2025-11-05T04:01:42.633+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-05T04:01:42.770+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): wait_for_completion> on 2025-11-05 04:00:48.359824+00:00
+[2025-11-05T04:01:42.845+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=115) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-05T04:01:42.858+0000] {standard_task_runner.py:72} INFO - Started process 116 to run task
+[2025-11-05T04:01:42.889+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_sql_a_mongo_run', 'wait_for_completion', 'manual__2025-11-05T04:00:48.359824+00:00', '--job-id', '157', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmpjzl9s2we']
+[2025-11-05T04:01:42.900+0000] {standard_task_runner.py:105} INFO - Job 157: Subtask wait_for_completion
+[2025-11-05T04:01:43.965+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T04:00:48.359824+00:00 [running]> on host a156e8c025d3
+[2025-11-05T04:01:44.358+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_sql_a_mongo_run' AIRFLOW_CTX_TASK_ID='wait_for_completion' AIRFLOW_CTX_EXECUTION_DATE='2025-11-05T04:00:48.359824+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-05T04:00:48.359824+00:00'
+[2025-11-05T04:01:44.360+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-05T04:01:44.467+0000] {logging_mixin.py:190} INFO - 🔍 Monitoreando Job ID: 10
+[2025-11-05T04:01:44.514+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:01:44.551+0000] {logging_mixin.py:190} INFO - 📊 Intento 1/360 - Estado: running
+[2025-11-05T04:01:49.629+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:01:49.668+0000] {logging_mixin.py:190} INFO - 📊 Intento 2/360 - Estado: running
+[2025-11-05T04:01:54.721+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:01:54.789+0000] {logging_mixin.py:190} INFO - 📊 Intento 3/360 - Estado: running
+[2025-11-05T04:01:59.841+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:01:59.899+0000] {logging_mixin.py:190} INFO - 📊 Intento 4/360 - Estado: running
+[2025-11-05T04:02:04.939+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:04.994+0000] {logging_mixin.py:190} INFO - 📊 Intento 5/360 - Estado: running
+[2025-11-05T04:02:10.101+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:10.164+0000] {logging_mixin.py:190} INFO - 📊 Intento 6/360 - Estado: running
+[2025-11-05T04:02:15.210+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:15.246+0000] {logging_mixin.py:190} INFO - 📊 Intento 7/360 - Estado: running
+[2025-11-05T04:02:20.262+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:20.286+0000] {logging_mixin.py:190} INFO - 📊 Intento 8/360 - Estado: cancelled
+[2025-11-05T04:02:20.288+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:20.289+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:25.304+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:25.321+0000] {logging_mixin.py:190} INFO - 📊 Intento 9/360 - Estado: cancelled
+[2025-11-05T04:02:25.323+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:25.324+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:30.342+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:30.360+0000] {logging_mixin.py:190} INFO - 📊 Intento 10/360 - Estado: cancelled
+[2025-11-05T04:02:30.361+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:30.362+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:35.376+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:35.392+0000] {logging_mixin.py:190} INFO - 📊 Intento 11/360 - Estado: cancelled
+[2025-11-05T04:02:35.393+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:35.394+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:40.415+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:40.430+0000] {logging_mixin.py:190} INFO - 📊 Intento 12/360 - Estado: cancelled
+[2025-11-05T04:02:40.431+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:40.432+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:45.446+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:45.458+0000] {logging_mixin.py:190} INFO - 📊 Intento 13/360 - Estado: cancelled
+[2025-11-05T04:02:45.459+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:45.460+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:50.475+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:50.499+0000] {logging_mixin.py:190} INFO - 📊 Intento 14/360 - Estado: cancelled
+[2025-11-05T04:02:50.515+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:50.517+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:02:55.533+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:02:55.550+0000] {logging_mixin.py:190} INFO - 📊 Intento 15/360 - Estado: cancelled
+[2025-11-05T04:02:55.551+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:02:55.552+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:00.565+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:00.580+0000] {logging_mixin.py:190} INFO - 📊 Intento 16/360 - Estado: cancelled
+[2025-11-05T04:03:00.581+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:00.582+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:05.598+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:05.621+0000] {logging_mixin.py:190} INFO - 📊 Intento 17/360 - Estado: cancelled
+[2025-11-05T04:03:05.622+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:05.624+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:10.643+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:10.661+0000] {logging_mixin.py:190} INFO - 📊 Intento 18/360 - Estado: cancelled
+[2025-11-05T04:03:10.662+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:10.663+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:15.681+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:15.699+0000] {logging_mixin.py:190} INFO - 📊 Intento 19/360 - Estado: cancelled
+[2025-11-05T04:03:15.700+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:15.701+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:20.716+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:20.733+0000] {logging_mixin.py:190} INFO - 📊 Intento 20/360 - Estado: cancelled
+[2025-11-05T04:03:20.736+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:20.739+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:25.758+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:25.777+0000] {logging_mixin.py:190} INFO - 📊 Intento 21/360 - Estado: cancelled
+[2025-11-05T04:03:25.778+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:25.780+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:30.798+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:30.840+0000] {logging_mixin.py:190} INFO - 📊 Intento 22/360 - Estado: cancelled
+[2025-11-05T04:03:30.842+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:30.852+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:35.867+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:35.887+0000] {logging_mixin.py:190} INFO - 📊 Intento 23/360 - Estado: cancelled
+[2025-11-05T04:03:35.888+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:35.890+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:40.909+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:40.923+0000] {logging_mixin.py:190} INFO - 📊 Intento 24/360 - Estado: cancelled
+[2025-11-05T04:03:40.928+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:40.928+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:45.963+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:45.989+0000] {logging_mixin.py:190} INFO - 📊 Intento 25/360 - Estado: cancelled
+[2025-11-05T04:03:45.990+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:45.992+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:51.019+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:51.036+0000] {logging_mixin.py:190} INFO - 📊 Intento 26/360 - Estado: cancelled
+[2025-11-05T04:03:51.038+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:51.039+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:03:56.062+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:03:56.082+0000] {logging_mixin.py:190} INFO - 📊 Intento 27/360 - Estado: cancelled
+[2025-11-05T04:03:56.083+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:03:56.084+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:01.099+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:01.114+0000] {logging_mixin.py:190} INFO - 📊 Intento 28/360 - Estado: cancelled
+[2025-11-05T04:04:01.115+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:01.116+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:06.139+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:06.160+0000] {logging_mixin.py:190} INFO - 📊 Intento 29/360 - Estado: cancelled
+[2025-11-05T04:04:06.162+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:06.166+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:11.195+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:11.222+0000] {logging_mixin.py:190} INFO - 📊 Intento 30/360 - Estado: cancelled
+[2025-11-05T04:04:11.225+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:11.229+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:16.243+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:16.256+0000] {logging_mixin.py:190} INFO - 📊 Intento 31/360 - Estado: cancelled
+[2025-11-05T04:04:16.258+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:16.259+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:21.273+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:21.287+0000] {logging_mixin.py:190} INFO - 📊 Intento 32/360 - Estado: cancelled
+[2025-11-05T04:04:21.288+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:21.289+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:26.303+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:26.317+0000] {logging_mixin.py:190} INFO - 📊 Intento 33/360 - Estado: cancelled
+[2025-11-05T04:04:26.318+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:26.320+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:31.337+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:31.358+0000] {logging_mixin.py:190} INFO - 📊 Intento 34/360 - Estado: cancelled
+[2025-11-05T04:04:31.359+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:31.360+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:36.382+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:36.408+0000] {logging_mixin.py:190} INFO - 📊 Intento 35/360 - Estado: cancelled
+[2025-11-05T04:04:36.409+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:36.410+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:41.461+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:41.610+0000] {logging_mixin.py:190} INFO - 📊 Intento 36/360 - Estado: cancelled
+[2025-11-05T04:04:41.615+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:41.616+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:46.631+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:46.655+0000] {logging_mixin.py:190} INFO - 📊 Intento 37/360 - Estado: cancelled
+[2025-11-05T04:04:46.657+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:46.658+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:51.676+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:51.698+0000] {logging_mixin.py:190} INFO - 📊 Intento 38/360 - Estado: cancelled
+[2025-11-05T04:04:51.700+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:51.701+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:04:56.714+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:04:56.739+0000] {logging_mixin.py:190} INFO - 📊 Intento 39/360 - Estado: cancelled
+[2025-11-05T04:04:56.740+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:04:56.741+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:01.755+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:01.777+0000] {logging_mixin.py:190} INFO - 📊 Intento 40/360 - Estado: cancelled
+[2025-11-05T04:05:01.778+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:01.780+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:06.802+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:06.831+0000] {logging_mixin.py:190} INFO - 📊 Intento 41/360 - Estado: cancelled
+[2025-11-05T04:05:06.833+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:06.837+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:11.877+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:11.913+0000] {logging_mixin.py:190} INFO - 📊 Intento 42/360 - Estado: cancelled
+[2025-11-05T04:05:11.915+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:11.916+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:16.930+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:16.950+0000] {logging_mixin.py:190} INFO - 📊 Intento 43/360 - Estado: cancelled
+[2025-11-05T04:05:16.951+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:16.952+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:21.969+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:21.988+0000] {logging_mixin.py:190} INFO - 📊 Intento 44/360 - Estado: cancelled
+[2025-11-05T04:05:21.992+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:21.993+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:27.009+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:27.030+0000] {logging_mixin.py:190} INFO - 📊 Intento 45/360 - Estado: cancelled
+[2025-11-05T04:05:27.031+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:27.032+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:32.070+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:32.092+0000] {logging_mixin.py:190} INFO - 📊 Intento 46/360 - Estado: cancelled
+[2025-11-05T04:05:32.093+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:32.094+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:37.108+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:37.123+0000] {logging_mixin.py:190} INFO - 📊 Intento 47/360 - Estado: cancelled
+[2025-11-05T04:05:37.125+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:37.126+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:42.143+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:42.159+0000] {logging_mixin.py:190} INFO - 📊 Intento 48/360 - Estado: cancelled
+[2025-11-05T04:05:42.161+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:42.162+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:47.177+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:47.195+0000] {logging_mixin.py:190} INFO - 📊 Intento 49/360 - Estado: cancelled
+[2025-11-05T04:05:47.196+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:47.197+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:52.212+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:52.234+0000] {logging_mixin.py:190} INFO - 📊 Intento 50/360 - Estado: cancelled
+[2025-11-05T04:05:52.236+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:52.237+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:05:57.255+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:05:57.277+0000] {logging_mixin.py:190} INFO - 📊 Intento 51/360 - Estado: cancelled
+[2025-11-05T04:05:57.279+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:05:57.280+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:02.297+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:02.338+0000] {logging_mixin.py:190} INFO - 📊 Intento 52/360 - Estado: cancelled
+[2025-11-05T04:06:02.342+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:02.345+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:07.360+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:07.376+0000] {logging_mixin.py:190} INFO - 📊 Intento 53/360 - Estado: cancelled
+[2025-11-05T04:06:07.377+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:07.378+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:12.408+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:12.478+0000] {logging_mixin.py:190} INFO - 📊 Intento 54/360 - Estado: cancelled
+[2025-11-05T04:06:12.486+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:12.487+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:17.504+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:17.522+0000] {logging_mixin.py:190} INFO - 📊 Intento 55/360 - Estado: cancelled
+[2025-11-05T04:06:17.523+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:17.524+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:22.541+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:22.587+0000] {logging_mixin.py:190} INFO - 📊 Intento 56/360 - Estado: cancelled
+[2025-11-05T04:06:22.590+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:22.591+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:27.605+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:27.623+0000] {logging_mixin.py:190} INFO - 📊 Intento 57/360 - Estado: cancelled
+[2025-11-05T04:06:27.624+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:27.625+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:32.649+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:32.687+0000] {logging_mixin.py:190} INFO - 📊 Intento 58/360 - Estado: cancelled
+[2025-11-05T04:06:32.692+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:32.693+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:37.710+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:37.728+0000] {logging_mixin.py:190} INFO - 📊 Intento 59/360 - Estado: cancelled
+[2025-11-05T04:06:37.730+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:37.731+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:42.758+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:42.777+0000] {logging_mixin.py:190} INFO - 📊 Intento 60/360 - Estado: cancelled
+[2025-11-05T04:06:42.778+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:42.779+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:47.798+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:47.822+0000] {logging_mixin.py:190} INFO - 📊 Intento 61/360 - Estado: cancelled
+[2025-11-05T04:06:47.824+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:47.824+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:52.854+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:52.899+0000] {logging_mixin.py:190} INFO - 📊 Intento 62/360 - Estado: cancelled
+[2025-11-05T04:06:52.901+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:52.902+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:06:57.916+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:06:57.936+0000] {logging_mixin.py:190} INFO - 📊 Intento 63/360 - Estado: cancelled
+[2025-11-05T04:06:57.938+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:06:57.939+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:02.958+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:02.980+0000] {logging_mixin.py:190} INFO - 📊 Intento 64/360 - Estado: cancelled
+[2025-11-05T04:07:02.981+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:02.983+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:07.999+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:08.019+0000] {logging_mixin.py:190} INFO - 📊 Intento 65/360 - Estado: cancelled
+[2025-11-05T04:07:08.020+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:08.021+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:13.052+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:13.075+0000] {logging_mixin.py:190} INFO - 📊 Intento 66/360 - Estado: cancelled
+[2025-11-05T04:07:13.077+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:13.078+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:18.100+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:18.128+0000] {logging_mixin.py:190} INFO - 📊 Intento 67/360 - Estado: cancelled
+[2025-11-05T04:07:18.129+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:18.131+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:23.145+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:23.163+0000] {logging_mixin.py:190} INFO - 📊 Intento 68/360 - Estado: cancelled
+[2025-11-05T04:07:23.164+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:23.165+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:28.183+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:28.202+0000] {logging_mixin.py:190} INFO - 📊 Intento 69/360 - Estado: cancelled
+[2025-11-05T04:07:28.203+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:28.205+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:33.246+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:33.306+0000] {logging_mixin.py:190} INFO - 📊 Intento 70/360 - Estado: cancelled
+[2025-11-05T04:07:33.312+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:33.324+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:38.347+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:38.367+0000] {logging_mixin.py:190} INFO - 📊 Intento 71/360 - Estado: cancelled
+[2025-11-05T04:07:38.370+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:38.376+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:43.400+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:43.433+0000] {logging_mixin.py:190} INFO - 📊 Intento 72/360 - Estado: cancelled
+[2025-11-05T04:07:43.437+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:43.439+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:48.453+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:48.471+0000] {logging_mixin.py:190} INFO - 📊 Intento 73/360 - Estado: cancelled
+[2025-11-05T04:07:48.472+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:48.473+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:53.488+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:53.511+0000] {logging_mixin.py:190} INFO - 📊 Intento 74/360 - Estado: cancelled
+[2025-11-05T04:07:53.513+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:53.514+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:07:58.534+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:07:58.552+0000] {logging_mixin.py:190} INFO - 📊 Intento 75/360 - Estado: cancelled
+[2025-11-05T04:07:58.554+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:07:58.555+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:03.571+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:03.592+0000] {logging_mixin.py:190} INFO - 📊 Intento 76/360 - Estado: cancelled
+[2025-11-05T04:08:03.595+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:03.596+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:08.613+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:08.631+0000] {logging_mixin.py:190} INFO - 📊 Intento 77/360 - Estado: cancelled
+[2025-11-05T04:08:08.632+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:08.633+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:13.658+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:13.677+0000] {logging_mixin.py:190} INFO - 📊 Intento 78/360 - Estado: cancelled
+[2025-11-05T04:08:13.678+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:13.679+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:18.693+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:18.712+0000] {logging_mixin.py:190} INFO - 📊 Intento 79/360 - Estado: cancelled
+[2025-11-05T04:08:18.714+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:18.714+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:23.730+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:23.749+0000] {logging_mixin.py:190} INFO - 📊 Intento 80/360 - Estado: cancelled
+[2025-11-05T04:08:23.751+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:23.752+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:28.766+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:28.784+0000] {logging_mixin.py:190} INFO - 📊 Intento 81/360 - Estado: cancelled
+[2025-11-05T04:08:28.786+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:28.787+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:33.806+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:33.829+0000] {logging_mixin.py:190} INFO - 📊 Intento 82/360 - Estado: cancelled
+[2025-11-05T04:08:33.833+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:33.834+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:38.849+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:38.871+0000] {logging_mixin.py:190} INFO - 📊 Intento 83/360 - Estado: cancelled
+[2025-11-05T04:08:38.872+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:38.873+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:43.899+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:43.925+0000] {logging_mixin.py:190} INFO - 📊 Intento 84/360 - Estado: cancelled
+[2025-11-05T04:08:43.927+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:43.927+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:48.941+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:48.956+0000] {logging_mixin.py:190} INFO - 📊 Intento 85/360 - Estado: cancelled
+[2025-11-05T04:08:48.958+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:48.959+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:53.974+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:53.992+0000] {logging_mixin.py:190} INFO - 📊 Intento 86/360 - Estado: cancelled
+[2025-11-05T04:08:53.993+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:53.994+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:08:59.008+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:08:59.027+0000] {logging_mixin.py:190} INFO - 📊 Intento 87/360 - Estado: cancelled
+[2025-11-05T04:08:59.028+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:08:59.029+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:04.044+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:04.061+0000] {logging_mixin.py:190} INFO - 📊 Intento 88/360 - Estado: cancelled
+[2025-11-05T04:09:04.062+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:04.064+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:09.085+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:09.107+0000] {logging_mixin.py:190} INFO - 📊 Intento 89/360 - Estado: cancelled
+[2025-11-05T04:09:09.108+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:09.109+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:14.139+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:14.165+0000] {logging_mixin.py:190} INFO - 📊 Intento 90/360 - Estado: cancelled
+[2025-11-05T04:09:14.166+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:14.168+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:19.187+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:19.210+0000] {logging_mixin.py:190} INFO - 📊 Intento 91/360 - Estado: cancelled
+[2025-11-05T04:09:19.211+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:19.212+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:24.227+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:24.245+0000] {logging_mixin.py:190} INFO - 📊 Intento 92/360 - Estado: cancelled
+[2025-11-05T04:09:24.246+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:24.247+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:29.265+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:29.287+0000] {logging_mixin.py:190} INFO - 📊 Intento 93/360 - Estado: cancelled
+[2025-11-05T04:09:29.288+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:29.289+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:34.305+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:34.326+0000] {logging_mixin.py:190} INFO - 📊 Intento 94/360 - Estado: cancelled
+[2025-11-05T04:09:34.327+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:34.328+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:39.345+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:39.362+0000] {logging_mixin.py:190} INFO - 📊 Intento 95/360 - Estado: cancelled
+[2025-11-05T04:09:39.363+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:39.364+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:44.397+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:44.417+0000] {logging_mixin.py:190} INFO - 📊 Intento 96/360 - Estado: cancelled
+[2025-11-05T04:09:44.418+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:44.422+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:49.439+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:49.458+0000] {logging_mixin.py:190} INFO - 📊 Intento 97/360 - Estado: cancelled
+[2025-11-05T04:09:49.459+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:49.460+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:54.476+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:54.497+0000] {logging_mixin.py:190} INFO - 📊 Intento 98/360 - Estado: cancelled
+[2025-11-05T04:09:54.498+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:54.499+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:09:59.515+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:09:59.542+0000] {logging_mixin.py:190} INFO - 📊 Intento 99/360 - Estado: cancelled
+[2025-11-05T04:09:59.546+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:09:59.547+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:04.564+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:04.581+0000] {logging_mixin.py:190} INFO - 📊 Intento 100/360 - Estado: cancelled
+[2025-11-05T04:10:04.585+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:04.586+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:09.602+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:09.624+0000] {logging_mixin.py:190} INFO - 📊 Intento 101/360 - Estado: cancelled
+[2025-11-05T04:10:09.635+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:09.662+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:14.676+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:14.692+0000] {logging_mixin.py:190} INFO - 📊 Intento 102/360 - Estado: cancelled
+[2025-11-05T04:10:14.693+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:14.694+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:19.724+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:19.749+0000] {logging_mixin.py:190} INFO - 📊 Intento 103/360 - Estado: cancelled
+[2025-11-05T04:10:19.755+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:19.758+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:24.779+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:24.796+0000] {logging_mixin.py:190} INFO - 📊 Intento 104/360 - Estado: cancelled
+[2025-11-05T04:10:24.797+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:24.797+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:29.831+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:29.880+0000] {logging_mixin.py:190} INFO - 📊 Intento 105/360 - Estado: cancelled
+[2025-11-05T04:10:29.889+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:29.895+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:34.910+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:34.929+0000] {logging_mixin.py:190} INFO - 📊 Intento 106/360 - Estado: cancelled
+[2025-11-05T04:10:34.936+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:34.937+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:39.996+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:40.031+0000] {logging_mixin.py:190} INFO - 📊 Intento 107/360 - Estado: cancelled
+[2025-11-05T04:10:40.033+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:40.039+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:45.058+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:45.079+0000] {logging_mixin.py:190} INFO - 📊 Intento 108/360 - Estado: cancelled
+[2025-11-05T04:10:45.081+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:45.082+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:50.099+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:50.123+0000] {logging_mixin.py:190} INFO - 📊 Intento 109/360 - Estado: cancelled
+[2025-11-05T04:10:50.125+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:50.126+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:10:55.141+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:10:55.165+0000] {logging_mixin.py:190} INFO - 📊 Intento 110/360 - Estado: cancelled
+[2025-11-05T04:10:55.168+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:10:55.170+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:00.207+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:00.243+0000] {logging_mixin.py:190} INFO - 📊 Intento 111/360 - Estado: cancelled
+[2025-11-05T04:11:00.245+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:00.248+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:05.271+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:05.291+0000] {logging_mixin.py:190} INFO - 📊 Intento 112/360 - Estado: cancelled
+[2025-11-05T04:11:05.292+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:05.294+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:10.326+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:10.344+0000] {logging_mixin.py:190} INFO - 📊 Intento 113/360 - Estado: cancelled
+[2025-11-05T04:11:10.346+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:10.347+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:15.363+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:15.381+0000] {logging_mixin.py:190} INFO - 📊 Intento 114/360 - Estado: cancelled
+[2025-11-05T04:11:15.383+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:15.385+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:20.416+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:20.451+0000] {logging_mixin.py:190} INFO - 📊 Intento 115/360 - Estado: cancelled
+[2025-11-05T04:11:20.457+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:20.459+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:25.475+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:25.490+0000] {logging_mixin.py:190} INFO - 📊 Intento 116/360 - Estado: cancelled
+[2025-11-05T04:11:25.491+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:25.492+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:30.505+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:30.522+0000] {logging_mixin.py:190} INFO - 📊 Intento 117/360 - Estado: cancelled
+[2025-11-05T04:11:30.523+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:30.524+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:35.545+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:35.567+0000] {logging_mixin.py:190} INFO - 📊 Intento 118/360 - Estado: cancelled
+[2025-11-05T04:11:35.568+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:35.569+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:40.609+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:40.623+0000] {logging_mixin.py:190} INFO - 📊 Intento 119/360 - Estado: cancelled
+[2025-11-05T04:11:40.624+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:40.625+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:45.640+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:45.656+0000] {logging_mixin.py:190} INFO - 📊 Intento 120/360 - Estado: cancelled
+[2025-11-05T04:11:45.657+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:45.658+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:50.671+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:50.687+0000] {logging_mixin.py:190} INFO - 📊 Intento 121/360 - Estado: cancelled
+[2025-11-05T04:11:50.689+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:50.690+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:11:55.703+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:11:55.719+0000] {logging_mixin.py:190} INFO - 📊 Intento 122/360 - Estado: cancelled
+[2025-11-05T04:11:55.721+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:11:55.722+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:00.737+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:00.759+0000] {logging_mixin.py:190} INFO - 📊 Intento 123/360 - Estado: cancelled
+[2025-11-05T04:12:00.760+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:00.761+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:05.774+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:05.795+0000] {logging_mixin.py:190} INFO - 📊 Intento 124/360 - Estado: cancelled
+[2025-11-05T04:12:05.796+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:05.797+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:10.834+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:10.857+0000] {logging_mixin.py:190} INFO - 📊 Intento 125/360 - Estado: cancelled
+[2025-11-05T04:12:10.858+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:10.859+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:15.877+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:15.892+0000] {logging_mixin.py:190} INFO - 📊 Intento 126/360 - Estado: cancelled
+[2025-11-05T04:12:15.893+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:15.894+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:20.921+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:20.949+0000] {logging_mixin.py:190} INFO - 📊 Intento 127/360 - Estado: cancelled
+[2025-11-05T04:12:20.952+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:20.953+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:25.967+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:25.984+0000] {logging_mixin.py:190} INFO - 📊 Intento 128/360 - Estado: cancelled
+[2025-11-05T04:12:25.985+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:25.988+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:31.006+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:31.025+0000] {logging_mixin.py:190} INFO - 📊 Intento 129/360 - Estado: cancelled
+[2025-11-05T04:12:31.032+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:31.038+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:36.057+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:36.076+0000] {logging_mixin.py:190} INFO - 📊 Intento 130/360 - Estado: cancelled
+[2025-11-05T04:12:36.080+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:36.081+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:41.119+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:41.135+0000] {logging_mixin.py:190} INFO - 📊 Intento 131/360 - Estado: cancelled
+[2025-11-05T04:12:41.137+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:41.138+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:46.155+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:46.180+0000] {logging_mixin.py:190} INFO - 📊 Intento 132/360 - Estado: cancelled
+[2025-11-05T04:12:46.181+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:46.183+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:51.199+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:51.272+0000] {logging_mixin.py:190} INFO - 📊 Intento 133/360 - Estado: cancelled
+[2025-11-05T04:12:51.274+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:51.276+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:12:56.290+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:12:56.311+0000] {logging_mixin.py:190} INFO - 📊 Intento 134/360 - Estado: cancelled
+[2025-11-05T04:12:56.312+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:12:56.313+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:01.326+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:01.344+0000] {logging_mixin.py:190} INFO - 📊 Intento 135/360 - Estado: cancelled
+[2025-11-05T04:13:01.345+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:01.346+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:06.360+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:06.382+0000] {logging_mixin.py:190} INFO - 📊 Intento 136/360 - Estado: cancelled
+[2025-11-05T04:13:06.384+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:06.384+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:11.409+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:11.427+0000] {logging_mixin.py:190} INFO - 📊 Intento 137/360 - Estado: cancelled
+[2025-11-05T04:13:11.428+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:11.429+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:16.445+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:16.463+0000] {logging_mixin.py:190} INFO - 📊 Intento 138/360 - Estado: cancelled
+[2025-11-05T04:13:16.465+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:16.466+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:21.485+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:21.503+0000] {logging_mixin.py:190} INFO - 📊 Intento 139/360 - Estado: cancelled
+[2025-11-05T04:13:21.504+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:21.505+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:26.519+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:26.537+0000] {logging_mixin.py:190} INFO - 📊 Intento 140/360 - Estado: cancelled
+[2025-11-05T04:13:26.538+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:26.539+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:31.553+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:31.568+0000] {logging_mixin.py:190} INFO - 📊 Intento 141/360 - Estado: cancelled
+[2025-11-05T04:13:31.569+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:31.570+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:36.584+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:36.603+0000] {logging_mixin.py:190} INFO - 📊 Intento 142/360 - Estado: cancelled
+[2025-11-05T04:13:36.605+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:36.605+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:41.628+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:41.643+0000] {logging_mixin.py:190} INFO - 📊 Intento 143/360 - Estado: cancelled
+[2025-11-05T04:13:41.644+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:41.645+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:46.660+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:46.677+0000] {logging_mixin.py:190} INFO - 📊 Intento 144/360 - Estado: cancelled
+[2025-11-05T04:13:46.679+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:46.680+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:51.694+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:51.713+0000] {logging_mixin.py:190} INFO - 📊 Intento 145/360 - Estado: cancelled
+[2025-11-05T04:13:51.714+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:51.716+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:13:56.731+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:13:56.749+0000] {logging_mixin.py:190} INFO - 📊 Intento 146/360 - Estado: cancelled
+[2025-11-05T04:13:56.752+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:13:56.753+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:01.768+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:01.788+0000] {logging_mixin.py:190} INFO - 📊 Intento 147/360 - Estado: cancelled
+[2025-11-05T04:14:01.789+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:01.791+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:06.807+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:06.824+0000] {logging_mixin.py:190} INFO - 📊 Intento 148/360 - Estado: cancelled
+[2025-11-05T04:14:06.825+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:06.826+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:11.840+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:11.858+0000] {logging_mixin.py:190} INFO - 📊 Intento 149/360 - Estado: cancelled
+[2025-11-05T04:14:11.862+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:11.863+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:16.878+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:16.895+0000] {logging_mixin.py:190} INFO - 📊 Intento 150/360 - Estado: cancelled
+[2025-11-05T04:14:16.896+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:16.897+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:21.915+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:21.933+0000] {logging_mixin.py:190} INFO - 📊 Intento 151/360 - Estado: cancelled
+[2025-11-05T04:14:21.934+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:21.935+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:26.952+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:26.972+0000] {logging_mixin.py:190} INFO - 📊 Intento 152/360 - Estado: cancelled
+[2025-11-05T04:14:26.974+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:26.975+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:31.991+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:32.010+0000] {logging_mixin.py:190} INFO - 📊 Intento 153/360 - Estado: cancelled
+[2025-11-05T04:14:32.011+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:32.012+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:37.028+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:37.047+0000] {logging_mixin.py:190} INFO - 📊 Intento 154/360 - Estado: cancelled
+[2025-11-05T04:14:37.048+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:37.049+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:42.064+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:42.083+0000] {logging_mixin.py:190} INFO - 📊 Intento 155/360 - Estado: cancelled
+[2025-11-05T04:14:42.084+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:42.085+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:47.099+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:47.113+0000] {logging_mixin.py:190} INFO - 📊 Intento 156/360 - Estado: cancelled
+[2025-11-05T04:14:47.115+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:47.115+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:52.131+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:52.151+0000] {logging_mixin.py:190} INFO - 📊 Intento 157/360 - Estado: cancelled
+[2025-11-05T04:14:52.153+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:52.154+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:14:57.169+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:14:57.195+0000] {logging_mixin.py:190} INFO - 📊 Intento 158/360 - Estado: cancelled
+[2025-11-05T04:14:57.196+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:14:57.197+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:02.218+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:02.257+0000] {logging_mixin.py:190} INFO - 📊 Intento 159/360 - Estado: cancelled
+[2025-11-05T04:15:02.261+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:02.263+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:07.280+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:07.297+0000] {logging_mixin.py:190} INFO - 📊 Intento 160/360 - Estado: cancelled
+[2025-11-05T04:15:07.300+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:07.301+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:12.316+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:12.357+0000] {logging_mixin.py:190} INFO - 📊 Intento 161/360 - Estado: cancelled
+[2025-11-05T04:15:12.361+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:12.363+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:17.381+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:17.397+0000] {logging_mixin.py:190} INFO - 📊 Intento 162/360 - Estado: cancelled
+[2025-11-05T04:15:17.399+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:17.400+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:22.416+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:22.439+0000] {logging_mixin.py:190} INFO - 📊 Intento 163/360 - Estado: cancelled
+[2025-11-05T04:15:22.441+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:22.442+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:27.457+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:27.475+0000] {logging_mixin.py:190} INFO - 📊 Intento 164/360 - Estado: cancelled
+[2025-11-05T04:15:27.476+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:27.477+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:32.498+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:32.521+0000] {logging_mixin.py:190} INFO - 📊 Intento 165/360 - Estado: cancelled
+[2025-11-05T04:15:32.522+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:32.523+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:37.538+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:37.557+0000] {logging_mixin.py:190} INFO - 📊 Intento 166/360 - Estado: cancelled
+[2025-11-05T04:15:37.558+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:37.559+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:42.572+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:42.590+0000] {logging_mixin.py:190} INFO - 📊 Intento 167/360 - Estado: cancelled
+[2025-11-05T04:15:42.591+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:42.592+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:47.606+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:47.625+0000] {logging_mixin.py:190} INFO - 📊 Intento 168/360 - Estado: cancelled
+[2025-11-05T04:15:47.626+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:47.627+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:52.643+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:52.663+0000] {logging_mixin.py:190} INFO - 📊 Intento 169/360 - Estado: cancelled
+[2025-11-05T04:15:52.665+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:52.666+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:15:57.680+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:15:57.698+0000] {logging_mixin.py:190} INFO - 📊 Intento 170/360 - Estado: cancelled
+[2025-11-05T04:15:57.699+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:15:57.700+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:02.718+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:02.740+0000] {logging_mixin.py:190} INFO - 📊 Intento 171/360 - Estado: cancelled
+[2025-11-05T04:16:02.741+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:02.742+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:07.756+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:07.772+0000] {logging_mixin.py:190} INFO - 📊 Intento 172/360 - Estado: cancelled
+[2025-11-05T04:16:07.774+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:07.775+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:12.791+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:12.810+0000] {logging_mixin.py:190} INFO - 📊 Intento 173/360 - Estado: cancelled
+[2025-11-05T04:16:12.811+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:12.813+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:17.842+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:17.859+0000] {logging_mixin.py:190} INFO - 📊 Intento 174/360 - Estado: cancelled
+[2025-11-05T04:16:17.861+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:17.862+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:22.877+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:22.896+0000] {logging_mixin.py:190} INFO - 📊 Intento 175/360 - Estado: cancelled
+[2025-11-05T04:16:22.897+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:22.898+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:27.919+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:27.937+0000] {logging_mixin.py:190} INFO - 📊 Intento 176/360 - Estado: cancelled
+[2025-11-05T04:16:27.941+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:27.942+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:32.983+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:33.086+0000] {logging_mixin.py:190} INFO - 📊 Intento 177/360 - Estado: cancelled
+[2025-11-05T04:16:33.094+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:33.099+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:38.114+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:38.131+0000] {logging_mixin.py:190} INFO - 📊 Intento 178/360 - Estado: cancelled
+[2025-11-05T04:16:38.133+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:38.134+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:43.149+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:43.167+0000] {logging_mixin.py:190} INFO - 📊 Intento 179/360 - Estado: cancelled
+[2025-11-05T04:16:43.169+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:43.170+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:48.184+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:48.198+0000] {logging_mixin.py:190} INFO - 📊 Intento 180/360 - Estado: cancelled
+[2025-11-05T04:16:48.199+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:48.200+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:53.228+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:53.262+0000] {logging_mixin.py:190} INFO - 📊 Intento 181/360 - Estado: cancelled
+[2025-11-05T04:16:53.263+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:53.264+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:16:58.286+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:16:58.305+0000] {logging_mixin.py:190} INFO - 📊 Intento 182/360 - Estado: cancelled
+[2025-11-05T04:16:58.307+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:16:58.309+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:03.327+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:03.348+0000] {logging_mixin.py:190} INFO - 📊 Intento 183/360 - Estado: cancelled
+[2025-11-05T04:17:03.350+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:03.351+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:08.366+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:08.386+0000] {logging_mixin.py:190} INFO - 📊 Intento 184/360 - Estado: cancelled
+[2025-11-05T04:17:08.387+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:08.389+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:13.402+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:13.417+0000] {logging_mixin.py:190} INFO - 📊 Intento 185/360 - Estado: cancelled
+[2025-11-05T04:17:13.418+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:13.419+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:18.433+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:18.453+0000] {logging_mixin.py:190} INFO - 📊 Intento 186/360 - Estado: cancelled
+[2025-11-05T04:17:18.454+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:18.455+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:23.470+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:23.498+0000] {logging_mixin.py:190} INFO - 📊 Intento 187/360 - Estado: cancelled
+[2025-11-05T04:17:23.499+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:23.500+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:28.516+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:28.536+0000] {logging_mixin.py:190} INFO - 📊 Intento 188/360 - Estado: cancelled
+[2025-11-05T04:17:28.538+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:28.539+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:33.561+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:33.600+0000] {logging_mixin.py:190} INFO - 📊 Intento 189/360 - Estado: cancelled
+[2025-11-05T04:17:33.602+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:33.603+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:38.621+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:38.650+0000] {logging_mixin.py:190} INFO - 📊 Intento 190/360 - Estado: cancelled
+[2025-11-05T04:17:38.651+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:38.652+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:43.664+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:43.683+0000] {logging_mixin.py:190} INFO - 📊 Intento 191/360 - Estado: cancelled
+[2025-11-05T04:17:43.684+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:43.685+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:48.699+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:48.714+0000] {logging_mixin.py:190} INFO - 📊 Intento 192/360 - Estado: cancelled
+[2025-11-05T04:17:48.716+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:48.716+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:53.731+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:53.746+0000] {logging_mixin.py:190} INFO - 📊 Intento 193/360 - Estado: cancelled
+[2025-11-05T04:17:53.747+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:53.748+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:17:58.762+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:17:58.779+0000] {logging_mixin.py:190} INFO - 📊 Intento 194/360 - Estado: cancelled
+[2025-11-05T04:17:58.780+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:17:58.781+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:03.795+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:03.820+0000] {logging_mixin.py:190} INFO - 📊 Intento 195/360 - Estado: cancelled
+[2025-11-05T04:18:03.822+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:03.823+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:08.841+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:08.860+0000] {logging_mixin.py:190} INFO - 📊 Intento 196/360 - Estado: cancelled
+[2025-11-05T04:18:08.861+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:08.862+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:13.873+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:13.889+0000] {logging_mixin.py:190} INFO - 📊 Intento 197/360 - Estado: cancelled
+[2025-11-05T04:18:13.890+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:13.891+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:18.905+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:18.922+0000] {logging_mixin.py:190} INFO - 📊 Intento 198/360 - Estado: cancelled
+[2025-11-05T04:18:18.923+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:18.923+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:23.938+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:23.953+0000] {logging_mixin.py:190} INFO - 📊 Intento 199/360 - Estado: cancelled
+[2025-11-05T04:18:23.957+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:23.958+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:28.974+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:28.992+0000] {logging_mixin.py:190} INFO - 📊 Intento 200/360 - Estado: cancelled
+[2025-11-05T04:18:28.993+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:28.994+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:34.013+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:34.046+0000] {logging_mixin.py:190} INFO - 📊 Intento 201/360 - Estado: cancelled
+[2025-11-05T04:18:34.047+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:34.049+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:39.069+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:39.089+0000] {logging_mixin.py:190} INFO - 📊 Intento 202/360 - Estado: cancelled
+[2025-11-05T04:18:39.090+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:39.091+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:44.101+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:44.119+0000] {logging_mixin.py:190} INFO - 📊 Intento 203/360 - Estado: cancelled
+[2025-11-05T04:18:44.120+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:44.121+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:49.135+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:49.157+0000] {logging_mixin.py:190} INFO - 📊 Intento 204/360 - Estado: cancelled
+[2025-11-05T04:18:49.159+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:49.160+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:54.176+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:54.191+0000] {logging_mixin.py:190} INFO - 📊 Intento 205/360 - Estado: cancelled
+[2025-11-05T04:18:54.193+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:54.194+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:18:59.208+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:18:59.223+0000] {logging_mixin.py:190} INFO - 📊 Intento 206/360 - Estado: cancelled
+[2025-11-05T04:18:59.225+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:18:59.227+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:04.244+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:04.262+0000] {logging_mixin.py:190} INFO - 📊 Intento 207/360 - Estado: cancelled
+[2025-11-05T04:19:04.263+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:04.264+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:09.280+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:09.302+0000] {logging_mixin.py:190} INFO - 📊 Intento 208/360 - Estado: cancelled
+[2025-11-05T04:19:09.303+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:09.304+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:14.315+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:14.330+0000] {logging_mixin.py:190} INFO - 📊 Intento 209/360 - Estado: cancelled
+[2025-11-05T04:19:14.332+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:14.335+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:19.351+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:19.365+0000] {logging_mixin.py:190} INFO - 📊 Intento 210/360 - Estado: cancelled
+[2025-11-05T04:19:19.366+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:19.367+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:24.381+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:24.395+0000] {logging_mixin.py:190} INFO - 📊 Intento 211/360 - Estado: cancelled
+[2025-11-05T04:19:24.397+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:24.398+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:29.424+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:29.445+0000] {logging_mixin.py:190} INFO - 📊 Intento 212/360 - Estado: cancelled
+[2025-11-05T04:19:29.446+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:29.449+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:34.464+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:34.481+0000] {logging_mixin.py:190} INFO - 📊 Intento 213/360 - Estado: cancelled
+[2025-11-05T04:19:34.482+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:34.484+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:39.500+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:39.534+0000] {logging_mixin.py:190} INFO - 📊 Intento 214/360 - Estado: cancelled
+[2025-11-05T04:19:39.536+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:39.538+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:44.549+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:44.570+0000] {logging_mixin.py:190} INFO - 📊 Intento 215/360 - Estado: cancelled
+[2025-11-05T04:19:44.573+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:44.574+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:49.588+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:49.604+0000] {logging_mixin.py:190} INFO - 📊 Intento 216/360 - Estado: cancelled
+[2025-11-05T04:19:49.605+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:49.606+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:54.623+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:54.640+0000] {logging_mixin.py:190} INFO - 📊 Intento 217/360 - Estado: cancelled
+[2025-11-05T04:19:54.641+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:54.642+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:19:59.656+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:19:59.673+0000] {logging_mixin.py:190} INFO - 📊 Intento 218/360 - Estado: cancelled
+[2025-11-05T04:19:59.674+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:19:59.675+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:04.690+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:04.708+0000] {logging_mixin.py:190} INFO - 📊 Intento 219/360 - Estado: cancelled
+[2025-11-05T04:20:04.709+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:04.710+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:09.734+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:09.750+0000] {logging_mixin.py:190} INFO - 📊 Intento 220/360 - Estado: cancelled
+[2025-11-05T04:20:09.751+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:09.752+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:14.766+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:14.784+0000] {logging_mixin.py:190} INFO - 📊 Intento 221/360 - Estado: cancelled
+[2025-11-05T04:20:14.786+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:14.787+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:19.809+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:19.837+0000] {logging_mixin.py:190} INFO - 📊 Intento 222/360 - Estado: cancelled
+[2025-11-05T04:20:19.842+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:19.843+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:24.862+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:24.882+0000] {logging_mixin.py:190} INFO - 📊 Intento 223/360 - Estado: cancelled
+[2025-11-05T04:20:24.883+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:24.884+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:29.919+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:29.940+0000] {logging_mixin.py:190} INFO - 📊 Intento 224/360 - Estado: cancelled
+[2025-11-05T04:20:29.941+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:29.947+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:34.965+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:34.985+0000] {logging_mixin.py:190} INFO - 📊 Intento 225/360 - Estado: cancelled
+[2025-11-05T04:20:34.986+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:34.987+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:40.001+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:40.027+0000] {logging_mixin.py:190} INFO - 📊 Intento 226/360 - Estado: cancelled
+[2025-11-05T04:20:40.028+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:40.030+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:45.052+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:45.071+0000] {logging_mixin.py:190} INFO - 📊 Intento 227/360 - Estado: cancelled
+[2025-11-05T04:20:45.075+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:45.076+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:50.107+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:50.131+0000] {logging_mixin.py:190} INFO - 📊 Intento 228/360 - Estado: cancelled
+[2025-11-05T04:20:50.132+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:50.133+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:20:55.148+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:20:55.167+0000] {logging_mixin.py:190} INFO - 📊 Intento 229/360 - Estado: cancelled
+[2025-11-05T04:20:55.168+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:20:55.169+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:00.185+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:00.225+0000] {logging_mixin.py:190} INFO - 📊 Intento 230/360 - Estado: cancelled
+[2025-11-05T04:21:00.227+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:00.229+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:05.245+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:05.261+0000] {logging_mixin.py:190} INFO - 📊 Intento 231/360 - Estado: cancelled
+[2025-11-05T04:21:05.267+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:05.268+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:10.296+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:10.335+0000] {logging_mixin.py:190} INFO - 📊 Intento 232/360 - Estado: cancelled
+[2025-11-05T04:21:10.338+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:10.345+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:15.364+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:15.397+0000] {logging_mixin.py:190} INFO - 📊 Intento 233/360 - Estado: cancelled
+[2025-11-05T04:21:15.398+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:15.399+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:20.414+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:20.429+0000] {logging_mixin.py:190} INFO - 📊 Intento 234/360 - Estado: cancelled
+[2025-11-05T04:21:20.430+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:20.431+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:25.447+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:25.461+0000] {logging_mixin.py:190} INFO - 📊 Intento 235/360 - Estado: cancelled
+[2025-11-05T04:21:25.463+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:25.464+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:30.478+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:30.496+0000] {logging_mixin.py:190} INFO - 📊 Intento 236/360 - Estado: cancelled
+[2025-11-05T04:21:30.500+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:30.501+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:35.515+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:35.532+0000] {logging_mixin.py:190} INFO - 📊 Intento 237/360 - Estado: cancelled
+[2025-11-05T04:21:35.534+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:35.535+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:40.550+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:40.580+0000] {logging_mixin.py:190} INFO - 📊 Intento 238/360 - Estado: cancelled
+[2025-11-05T04:21:40.581+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:40.584+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:45.600+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:45.619+0000] {logging_mixin.py:190} INFO - 📊 Intento 239/360 - Estado: cancelled
+[2025-11-05T04:21:45.620+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:45.620+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:50.641+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:50.668+0000] {logging_mixin.py:190} INFO - 📊 Intento 240/360 - Estado: cancelled
+[2025-11-05T04:21:50.670+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:50.672+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:21:55.690+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:21:55.712+0000] {logging_mixin.py:190} INFO - 📊 Intento 241/360 - Estado: cancelled
+[2025-11-05T04:21:55.714+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:21:55.716+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:00.732+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:00.752+0000] {logging_mixin.py:190} INFO - 📊 Intento 242/360 - Estado: cancelled
+[2025-11-05T04:22:00.753+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:00.754+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:05.769+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:05.783+0000] {logging_mixin.py:190} INFO - 📊 Intento 243/360 - Estado: cancelled
+[2025-11-05T04:22:05.784+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:05.785+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:10.799+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:10.817+0000] {logging_mixin.py:190} INFO - 📊 Intento 244/360 - Estado: cancelled
+[2025-11-05T04:22:10.819+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:10.822+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:15.836+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:15.859+0000] {logging_mixin.py:190} INFO - 📊 Intento 245/360 - Estado: cancelled
+[2025-11-05T04:22:15.861+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:15.866+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:20.884+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:20.903+0000] {logging_mixin.py:190} INFO - 📊 Intento 246/360 - Estado: cancelled
+[2025-11-05T04:22:20.904+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:20.905+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:25.922+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:25.940+0000] {logging_mixin.py:190} INFO - 📊 Intento 247/360 - Estado: cancelled
+[2025-11-05T04:22:25.942+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:25.943+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:30.957+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:30.976+0000] {logging_mixin.py:190} INFO - 📊 Intento 248/360 - Estado: cancelled
+[2025-11-05T04:22:30.977+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:30.979+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:35.994+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:36.008+0000] {logging_mixin.py:190} INFO - 📊 Intento 249/360 - Estado: cancelled
+[2025-11-05T04:22:36.010+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:36.011+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:41.022+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:41.038+0000] {logging_mixin.py:190} INFO - 📊 Intento 250/360 - Estado: cancelled
+[2025-11-05T04:22:41.039+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:41.041+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:46.056+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:46.076+0000] {logging_mixin.py:190} INFO - 📊 Intento 251/360 - Estado: cancelled
+[2025-11-05T04:22:46.077+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:46.078+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:51.093+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:51.113+0000] {logging_mixin.py:190} INFO - 📊 Intento 252/360 - Estado: cancelled
+[2025-11-05T04:22:51.114+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:51.115+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:22:56.129+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:22:56.145+0000] {logging_mixin.py:190} INFO - 📊 Intento 253/360 - Estado: cancelled
+[2025-11-05T04:22:56.147+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:22:56.148+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:01.163+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:01.177+0000] {logging_mixin.py:190} INFO - 📊 Intento 254/360 - Estado: cancelled
+[2025-11-05T04:23:01.178+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:01.180+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:06.195+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:06.214+0000] {logging_mixin.py:190} INFO - 📊 Intento 255/360 - Estado: cancelled
+[2025-11-05T04:23:06.216+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:06.217+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:11.226+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:11.244+0000] {logging_mixin.py:190} INFO - 📊 Intento 256/360 - Estado: cancelled
+[2025-11-05T04:23:11.246+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:11.247+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:16.266+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:16.291+0000] {logging_mixin.py:190} INFO - 📊 Intento 257/360 - Estado: cancelled
+[2025-11-05T04:23:16.293+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:16.294+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:21.309+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:21.331+0000] {logging_mixin.py:190} INFO - 📊 Intento 258/360 - Estado: cancelled
+[2025-11-05T04:23:21.332+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:21.333+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:26.352+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:26.372+0000] {logging_mixin.py:190} INFO - 📊 Intento 259/360 - Estado: cancelled
+[2025-11-05T04:23:26.373+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:26.374+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:31.388+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:31.416+0000] {logging_mixin.py:190} INFO - 📊 Intento 260/360 - Estado: cancelled
+[2025-11-05T04:23:31.417+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:31.419+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:36.433+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:36.451+0000] {logging_mixin.py:190} INFO - 📊 Intento 261/360 - Estado: cancelled
+[2025-11-05T04:23:36.452+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:36.454+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:41.464+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:41.482+0000] {logging_mixin.py:190} INFO - 📊 Intento 262/360 - Estado: cancelled
+[2025-11-05T04:23:41.484+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:41.485+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:46.499+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:46.517+0000] {logging_mixin.py:190} INFO - 📊 Intento 263/360 - Estado: cancelled
+[2025-11-05T04:23:46.518+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:46.522+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:51.540+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:51.561+0000] {logging_mixin.py:190} INFO - 📊 Intento 264/360 - Estado: cancelled
+[2025-11-05T04:23:51.564+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:51.567+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:23:56.582+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:23:56.603+0000] {logging_mixin.py:190} INFO - 📊 Intento 265/360 - Estado: cancelled
+[2025-11-05T04:23:56.605+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:23:56.607+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:01.629+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:01.645+0000] {logging_mixin.py:190} INFO - 📊 Intento 266/360 - Estado: cancelled
+[2025-11-05T04:24:01.647+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:01.648+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:06.662+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:06.676+0000] {logging_mixin.py:190} INFO - 📊 Intento 267/360 - Estado: cancelled
+[2025-11-05T04:24:06.677+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:06.678+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:11.687+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:11.703+0000] {logging_mixin.py:190} INFO - 📊 Intento 268/360 - Estado: cancelled
+[2025-11-05T04:24:11.704+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:11.705+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:16.720+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:16.738+0000] {logging_mixin.py:190} INFO - 📊 Intento 269/360 - Estado: cancelled
+[2025-11-05T04:24:16.739+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:16.740+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:21.755+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:21.783+0000] {logging_mixin.py:190} INFO - 📊 Intento 270/360 - Estado: cancelled
+[2025-11-05T04:24:21.784+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:21.785+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:26.807+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:26.829+0000] {logging_mixin.py:190} INFO - 📊 Intento 271/360 - Estado: cancelled
+[2025-11-05T04:24:26.830+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:26.831+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:31.846+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:31.863+0000] {logging_mixin.py:190} INFO - 📊 Intento 272/360 - Estado: cancelled
+[2025-11-05T04:24:31.864+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:31.865+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:36.887+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:36.907+0000] {logging_mixin.py:190} INFO - 📊 Intento 273/360 - Estado: cancelled
+[2025-11-05T04:24:36.915+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:36.917+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:41.935+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:41.952+0000] {logging_mixin.py:190} INFO - 📊 Intento 274/360 - Estado: cancelled
+[2025-11-05T04:24:41.953+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:41.954+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:46.969+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:46.983+0000] {logging_mixin.py:190} INFO - 📊 Intento 275/360 - Estado: cancelled
+[2025-11-05T04:24:46.984+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:46.985+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:52.001+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:52.022+0000] {logging_mixin.py:190} INFO - 📊 Intento 276/360 - Estado: cancelled
+[2025-11-05T04:24:52.023+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:52.024+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:24:57.037+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:24:57.054+0000] {logging_mixin.py:190} INFO - 📊 Intento 277/360 - Estado: cancelled
+[2025-11-05T04:24:57.055+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:24:57.056+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:02.072+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:02.090+0000] {logging_mixin.py:190} INFO - 📊 Intento 278/360 - Estado: cancelled
+[2025-11-05T04:25:02.091+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:02.092+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:07.108+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:07.124+0000] {logging_mixin.py:190} INFO - 📊 Intento 279/360 - Estado: cancelled
+[2025-11-05T04:25:07.131+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:07.131+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:12.141+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:12.158+0000] {logging_mixin.py:190} INFO - 📊 Intento 280/360 - Estado: cancelled
+[2025-11-05T04:25:12.159+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:12.160+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:17.174+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:17.189+0000] {logging_mixin.py:190} INFO - 📊 Intento 281/360 - Estado: cancelled
+[2025-11-05T04:25:17.190+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:17.191+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:22.208+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:22.224+0000] {logging_mixin.py:190} INFO - 📊 Intento 282/360 - Estado: cancelled
+[2025-11-05T04:25:22.225+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:22.226+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:27.244+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:27.263+0000] {logging_mixin.py:190} INFO - 📊 Intento 283/360 - Estado: cancelled
+[2025-11-05T04:25:27.264+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:27.265+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:32.280+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:32.301+0000] {logging_mixin.py:190} INFO - 📊 Intento 284/360 - Estado: cancelled
+[2025-11-05T04:25:32.302+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:32.303+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:37.323+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:37.351+0000] {logging_mixin.py:190} INFO - 📊 Intento 285/360 - Estado: cancelled
+[2025-11-05T04:25:37.356+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:37.357+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:42.365+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:42.385+0000] {logging_mixin.py:190} INFO - 📊 Intento 286/360 - Estado: cancelled
+[2025-11-05T04:25:42.386+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:42.389+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:47.407+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:47.421+0000] {logging_mixin.py:190} INFO - 📊 Intento 287/360 - Estado: cancelled
+[2025-11-05T04:25:47.423+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:47.424+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:52.440+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:52.458+0000] {logging_mixin.py:190} INFO - 📊 Intento 288/360 - Estado: cancelled
+[2025-11-05T04:25:52.459+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:52.460+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:25:57.476+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:25:57.496+0000] {logging_mixin.py:190} INFO - 📊 Intento 289/360 - Estado: cancelled
+[2025-11-05T04:25:57.498+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:25:57.499+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:02.516+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:02.535+0000] {logging_mixin.py:190} INFO - 📊 Intento 290/360 - Estado: cancelled
+[2025-11-05T04:26:02.536+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:02.537+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:07.555+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:07.575+0000] {logging_mixin.py:190} INFO - 📊 Intento 291/360 - Estado: cancelled
+[2025-11-05T04:26:07.576+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:07.577+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:12.586+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:12.616+0000] {logging_mixin.py:190} INFO - 📊 Intento 292/360 - Estado: cancelled
+[2025-11-05T04:26:12.618+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:12.620+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:17.637+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:17.651+0000] {logging_mixin.py:190} INFO - 📊 Intento 293/360 - Estado: cancelled
+[2025-11-05T04:26:17.653+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:17.654+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:22.672+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:22.689+0000] {logging_mixin.py:190} INFO - 📊 Intento 294/360 - Estado: cancelled
+[2025-11-05T04:26:22.690+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:22.691+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:27.708+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:27.777+0000] {logging_mixin.py:190} INFO - 📊 Intento 295/360 - Estado: cancelled
+[2025-11-05T04:26:27.778+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:27.780+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:32.818+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:32.846+0000] {logging_mixin.py:190} INFO - 📊 Intento 296/360 - Estado: cancelled
+[2025-11-05T04:26:32.848+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:32.851+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:37.870+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:37.891+0000] {logging_mixin.py:190} INFO - 📊 Intento 297/360 - Estado: cancelled
+[2025-11-05T04:26:37.893+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:37.894+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:42.907+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:42.928+0000] {logging_mixin.py:190} INFO - 📊 Intento 298/360 - Estado: cancelled
+[2025-11-05T04:26:42.929+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:42.930+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:47.944+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:47.959+0000] {logging_mixin.py:190} INFO - 📊 Intento 299/360 - Estado: cancelled
+[2025-11-05T04:26:47.961+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:47.962+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:52.983+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:53.010+0000] {logging_mixin.py:190} INFO - 📊 Intento 300/360 - Estado: cancelled
+[2025-11-05T04:26:53.012+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:53.013+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:26:58.028+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:26:58.051+0000] {logging_mixin.py:190} INFO - 📊 Intento 301/360 - Estado: cancelled
+[2025-11-05T04:26:58.052+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:26:58.053+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:03.074+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:03.092+0000] {logging_mixin.py:190} INFO - 📊 Intento 302/360 - Estado: cancelled
+[2025-11-05T04:27:03.094+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:03.095+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:08.109+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:08.128+0000] {logging_mixin.py:190} INFO - 📊 Intento 303/360 - Estado: cancelled
+[2025-11-05T04:27:08.129+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:08.130+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:13.141+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:13.163+0000] {logging_mixin.py:190} INFO - 📊 Intento 304/360 - Estado: cancelled
+[2025-11-05T04:27:13.164+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:13.165+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:18.182+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:18.197+0000] {logging_mixin.py:190} INFO - 📊 Intento 305/360 - Estado: cancelled
+[2025-11-05T04:27:18.199+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:18.200+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:23.215+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:23.229+0000] {logging_mixin.py:190} INFO - 📊 Intento 306/360 - Estado: cancelled
+[2025-11-05T04:27:23.230+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:23.231+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:28.246+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:28.266+0000] {logging_mixin.py:190} INFO - 📊 Intento 307/360 - Estado: cancelled
+[2025-11-05T04:27:28.267+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:28.268+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:33.292+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:33.329+0000] {logging_mixin.py:190} INFO - 📊 Intento 308/360 - Estado: cancelled
+[2025-11-05T04:27:33.331+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:33.332+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:38.345+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:38.360+0000] {logging_mixin.py:190} INFO - 📊 Intento 309/360 - Estado: cancelled
+[2025-11-05T04:27:38.361+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:38.362+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:43.375+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:43.394+0000] {logging_mixin.py:190} INFO - 📊 Intento 310/360 - Estado: cancelled
+[2025-11-05T04:27:43.395+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:43.397+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:48.410+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:48.426+0000] {logging_mixin.py:190} INFO - 📊 Intento 311/360 - Estado: cancelled
+[2025-11-05T04:27:48.428+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:48.428+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:53.443+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:53.458+0000] {logging_mixin.py:190} INFO - 📊 Intento 312/360 - Estado: cancelled
+[2025-11-05T04:27:53.459+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:53.460+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:27:58.478+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:27:58.501+0000] {logging_mixin.py:190} INFO - 📊 Intento 313/360 - Estado: cancelled
+[2025-11-05T04:27:58.504+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:27:58.505+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:03.521+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:03.539+0000] {logging_mixin.py:190} INFO - 📊 Intento 314/360 - Estado: cancelled
+[2025-11-05T04:28:03.540+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:03.541+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:08.559+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:08.578+0000] {logging_mixin.py:190} INFO - 📊 Intento 315/360 - Estado: cancelled
+[2025-11-05T04:28:08.583+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:08.584+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:13.600+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:13.637+0000] {logging_mixin.py:190} INFO - 📊 Intento 316/360 - Estado: cancelled
+[2025-11-05T04:28:13.639+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:13.639+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:18.659+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:18.674+0000] {logging_mixin.py:190} INFO - 📊 Intento 317/360 - Estado: cancelled
+[2025-11-05T04:28:18.675+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:18.676+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:23.690+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:23.706+0000] {logging_mixin.py:190} INFO - 📊 Intento 318/360 - Estado: cancelled
+[2025-11-05T04:28:23.707+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:23.707+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:28.724+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:28.739+0000] {logging_mixin.py:190} INFO - 📊 Intento 319/360 - Estado: cancelled
+[2025-11-05T04:28:28.740+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:28.742+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:33.764+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:33.801+0000] {logging_mixin.py:190} INFO - 📊 Intento 320/360 - Estado: cancelled
+[2025-11-05T04:28:33.802+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:33.806+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:38.825+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:38.840+0000] {logging_mixin.py:190} INFO - 📊 Intento 321/360 - Estado: cancelled
+[2025-11-05T04:28:38.842+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:38.844+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:43.862+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:43.879+0000] {logging_mixin.py:190} INFO - 📊 Intento 322/360 - Estado: cancelled
+[2025-11-05T04:28:43.880+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:43.881+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:48.904+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:48.920+0000] {logging_mixin.py:190} INFO - 📊 Intento 323/360 - Estado: cancelled
+[2025-11-05T04:28:48.921+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:48.923+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:53.937+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:53.956+0000] {logging_mixin.py:190} INFO - 📊 Intento 324/360 - Estado: cancelled
+[2025-11-05T04:28:53.958+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:53.963+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:28:58.984+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:28:59.018+0000] {logging_mixin.py:190} INFO - 📊 Intento 325/360 - Estado: cancelled
+[2025-11-05T04:28:59.021+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:28:59.021+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:04.040+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:04.059+0000] {logging_mixin.py:190} INFO - 📊 Intento 326/360 - Estado: cancelled
+[2025-11-05T04:29:04.064+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:04.065+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:09.086+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:09.107+0000] {logging_mixin.py:190} INFO - 📊 Intento 327/360 - Estado: cancelled
+[2025-11-05T04:29:09.108+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:09.109+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:14.131+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:14.152+0000] {logging_mixin.py:190} INFO - 📊 Intento 328/360 - Estado: cancelled
+[2025-11-05T04:29:14.153+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:14.155+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:19.171+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:19.192+0000] {logging_mixin.py:190} INFO - 📊 Intento 329/360 - Estado: cancelled
+[2025-11-05T04:29:19.193+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:19.194+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:24.210+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:24.227+0000] {logging_mixin.py:190} INFO - 📊 Intento 330/360 - Estado: cancelled
+[2025-11-05T04:29:24.228+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:24.229+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:29.251+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:29.280+0000] {logging_mixin.py:190} INFO - 📊 Intento 331/360 - Estado: cancelled
+[2025-11-05T04:29:29.281+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:29.282+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:34.299+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:34.317+0000] {logging_mixin.py:190} INFO - 📊 Intento 332/360 - Estado: cancelled
+[2025-11-05T04:29:34.319+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:34.320+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:39.335+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:39.353+0000] {logging_mixin.py:190} INFO - 📊 Intento 333/360 - Estado: cancelled
+[2025-11-05T04:29:39.354+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:39.355+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:44.371+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:44.387+0000] {logging_mixin.py:190} INFO - 📊 Intento 334/360 - Estado: cancelled
+[2025-11-05T04:29:44.388+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:44.389+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:49.404+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:49.420+0000] {logging_mixin.py:190} INFO - 📊 Intento 335/360 - Estado: cancelled
+[2025-11-05T04:29:49.422+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:49.423+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:54.440+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:54.458+0000] {logging_mixin.py:190} INFO - 📊 Intento 336/360 - Estado: cancelled
+[2025-11-05T04:29:54.459+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:54.461+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:29:59.476+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:29:59.496+0000] {logging_mixin.py:190} INFO - 📊 Intento 337/360 - Estado: cancelled
+[2025-11-05T04:29:59.497+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:29:59.498+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:04.513+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:04.528+0000] {logging_mixin.py:190} INFO - 📊 Intento 338/360 - Estado: cancelled
+[2025-11-05T04:30:04.529+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:04.531+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:09.548+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:09.565+0000] {logging_mixin.py:190} INFO - 📊 Intento 339/360 - Estado: cancelled
+[2025-11-05T04:30:09.566+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:09.567+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:14.582+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:14.597+0000] {logging_mixin.py:190} INFO - 📊 Intento 340/360 - Estado: cancelled
+[2025-11-05T04:30:14.598+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:14.600+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:19.624+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:19.647+0000] {logging_mixin.py:190} INFO - 📊 Intento 341/360 - Estado: cancelled
+[2025-11-05T04:30:19.649+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:19.650+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:24.665+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:24.684+0000] {logging_mixin.py:190} INFO - 📊 Intento 342/360 - Estado: cancelled
+[2025-11-05T04:30:24.685+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:24.686+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:29.705+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:29.721+0000] {logging_mixin.py:190} INFO - 📊 Intento 343/360 - Estado: cancelled
+[2025-11-05T04:30:29.722+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:29.723+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:34.737+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:34.757+0000] {logging_mixin.py:190} INFO - 📊 Intento 344/360 - Estado: cancelled
+[2025-11-05T04:30:34.758+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:34.759+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:39.776+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:39.796+0000] {logging_mixin.py:190} INFO - 📊 Intento 345/360 - Estado: cancelled
+[2025-11-05T04:30:39.797+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:39.798+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:44.826+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:44.854+0000] {logging_mixin.py:190} INFO - 📊 Intento 346/360 - Estado: cancelled
+[2025-11-05T04:30:44.855+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:44.856+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:49.871+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:49.901+0000] {logging_mixin.py:190} INFO - 📊 Intento 347/360 - Estado: cancelled
+[2025-11-05T04:30:49.911+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:49.918+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:54.937+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:54.952+0000] {logging_mixin.py:190} INFO - 📊 Intento 348/360 - Estado: cancelled
+[2025-11-05T04:30:54.953+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:30:54.956+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:30:59.975+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:30:59.998+0000] {logging_mixin.py:190} INFO - 📊 Intento 349/360 - Estado: cancelled
+[2025-11-05T04:31:00.002+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:00.003+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:05.018+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:05.035+0000] {logging_mixin.py:190} INFO - 📊 Intento 350/360 - Estado: cancelled
+[2025-11-05T04:31:05.037+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:05.038+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:10.056+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:10.080+0000] {logging_mixin.py:190} INFO - 📊 Intento 351/360 - Estado: cancelled
+[2025-11-05T04:31:10.082+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:10.083+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:15.100+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:15.116+0000] {logging_mixin.py:190} INFO - 📊 Intento 352/360 - Estado: cancelled
+[2025-11-05T04:31:15.117+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:15.119+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:20.146+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:20.170+0000] {logging_mixin.py:190} INFO - 📊 Intento 353/360 - Estado: cancelled
+[2025-11-05T04:31:20.172+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:20.173+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:25.189+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:25.215+0000] {logging_mixin.py:190} INFO - 📊 Intento 354/360 - Estado: cancelled
+[2025-11-05T04:31:25.216+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:25.217+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:30.246+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:30.290+0000] {logging_mixin.py:190} INFO - 📊 Intento 355/360 - Estado: cancelled
+[2025-11-05T04:31:30.292+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:30.293+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:35.308+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:35.322+0000] {logging_mixin.py:190} INFO - 📊 Intento 356/360 - Estado: cancelled
+[2025-11-05T04:31:35.323+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:35.324+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:40.355+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:40.386+0000] {logging_mixin.py:190} INFO - 📊 Intento 357/360 - Estado: cancelled
+[2025-11-05T04:31:40.387+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:40.389+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:45.418+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:45.440+0000] {logging_mixin.py:190} INFO - 📊 Intento 358/360 - Estado: cancelled
+[2025-11-05T04:31:45.444+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:45.445+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:50.459+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:50.474+0000] {logging_mixin.py:190} INFO - 📊 Intento 359/360 - Estado: cancelled
+[2025-11-05T04:31:50.475+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:50.476+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:31:55.490+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T04:31:55.508+0000] {logging_mixin.py:190} INFO - 📊 Intento 360/360 - Estado: cancelled
+[2025-11-05T04:31:55.510+0000] {logging_mixin.py:190} INFO - ⚠️ Job cancelado
+[2025-11-05T04:31:55.511+0000] {logging_mixin.py:190} INFO - ⚠️ Error consultando estado: El job 10 fue cancelado.
+[2025-11-05T04:32:00.515+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 762, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/Dag_airbytes.py", line 68, in wait_for_job_completion
+Exception: Timeout: El job 10 no terminó en 30 minutos
+[2025-11-05T04:32:00.569+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=airbyte_sql_a_mongo_run, task_id=wait_for_completion, run_id=manual__2025-11-05T04:00:48.359824+00:00, execution_date=20251105T040048, start_date=20251105T040142, end_date=20251105T043200
+[2025-11-05T04:32:00.607+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-05T04:32:00.609+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 157 for task wait_for_completion (Timeout: El job 10 no terminó en 30 minutos; 116)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 762, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/Dag_airbytes.py", line 68, in wait_for_job_completion
+Exception: Timeout: El job 10 no terminó en 30 minutos
+[2025-11-05T04:32:00.716+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-11-05T04:32:00.775+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-05T04:32:00.782+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

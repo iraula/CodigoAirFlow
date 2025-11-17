@@ -1,0 +1,28 @@
+[2025-10-30T15:34:45.588+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-30T15:34:45.631+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sync_vendedores_radar.obtener_ids_auditoria manual__2025-10-30T15:34:43.627912+00:00 [queued]>
+[2025-10-30T15:34:45.656+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sync_vendedores_radar.obtener_ids_auditoria manual__2025-10-30T15:34:43.627912+00:00 [queued]>
+[2025-10-30T15:34:45.657+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2025-10-30T15:34:45.689+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): obtener_ids_auditoria> on 2025-10-30 15:34:43.627912+00:00
+[2025-10-30T15:34:45.714+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=67) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-30T15:34:45.718+0000] {standard_task_runner.py:72} INFO - Started process 68 to run task
+[2025-10-30T15:34:45.720+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'sync_vendedores_radar', 'obtener_ids_auditoria', 'manual__2025-10-30T15:34:43.627912+00:00', '--job-id', '92', '--raw', '--subdir', 'DAGS_FOLDER/vendedor_sync_dag.py', '--cfg-path', '/tmp/tmpp1ffbx0k']
+[2025-10-30T15:34:45.724+0000] {standard_task_runner.py:105} INFO - Job 92: Subtask obtener_ids_auditoria
+[2025-10-30T15:34:45.878+0000] {task_command.py:467} INFO - Running <TaskInstance: sync_vendedores_radar.obtener_ids_auditoria manual__2025-10-30T15:34:43.627912+00:00 [running]> on host 1a3072652575
+[2025-10-30T15:34:46.238+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='radar365' AIRFLOW_CTX_DAG_ID='sync_vendedores_radar' AIRFLOW_CTX_TASK_ID='obtener_ids_auditoria' AIRFLOW_CTX_EXECUTION_DATE='2025-10-30T15:34:43.627912+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-30T15:34:43.627912+00:00'
+[2025-10-30T15:34:46.242+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-30T15:34:46.371+0000] {base.py:84} INFO - Retrieving connection 'sqlserver_digalimenta'
+[2025-10-30T15:34:46.446+0000] {sql.py:544} INFO - Running statement: 
+      
+	     SELECT ClavePrimaria as IdAuditoria
+              FROM AuditoriaCambiosRadar
+              WHERE TipoOperacion IN ('DELETE','UPDATE','INSERT')
+                AND Tabla = 'Vendedor'
+    , parameters: None
+[2025-10-30T15:34:46.473+0000] {python.py:240} INFO - Done. Returned value was: ['124783', '125391', '124783', '125391']
+[2025-10-30T15:34:46.574+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-30T15:34:46.580+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=sync_vendedores_radar, task_id=obtener_ids_auditoria, run_id=manual__2025-10-30T15:34:43.627912+00:00, execution_date=20251030T153443, start_date=20251030T153445, end_date=20251030T153446
+[2025-10-30T15:34:46.684+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-30T15:34:46.765+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-30T15:34:46.768+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

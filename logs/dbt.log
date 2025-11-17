@@ -1,0 +1,71 @@
+[0m21:26:46.848742 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c484ad460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c47fbf0b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c47efa270>]}
+
+
+============================== 21:26:46.977989 | 16111ce3-105f-45fa-8c6e-88dd85fbbd65 ==============================
+[0m21:26:46.977989 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:26:46.981167 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt init proyecto_dbt_clickhouse', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m21:26:47.019889 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse dict {'dir': PosixPath('/root/.dbt')}
+[0m21:26:47.022293 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m21:26:47.028545 [debug] [MainThread]: Starter project path: /home/airflow/.local/lib/python3.12/site-packages/dbt/include/starter_project
+[0m21:26:47.059688 [info ] [MainThread]: 
+Your new dbt project "proyecto_dbt_clickhouse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:26:47.061224 [info ] [MainThread]: Setting up your profile.
+[0m21:27:03.612770 [info ] [MainThread]: No sample profile found for clickhouse.
+[0m21:27:03.617116 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 16.861917, "process_user_time": 3.024041, "process_kernel_time": 0.655071, "process_mem_max_rss": "107188", "process_in_blocks": "8", "process_out_blocks": "352"}
+[0m21:27:03.621224 [debug] [MainThread]: Command `dbt init` succeeded at 21:27:03.620659 after 16.87 seconds
+[0m21:27:03.622861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c484ad460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c47e42840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x707c478b1ee0>]}
+[0m21:27:03.624877 [debug] [MainThread]: Flushing usage events
+[0m21:27:07.635806 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
+[0m21:29:49.119256 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8eba3920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8eba38f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8eba3950>]}
+
+
+============================== 21:29:49.125058 | d3b33d55-b316-49ae-829b-397477c5f3b3 ==============================
+[0m21:29:49.125058 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:29:49.128601 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m21:29:49.153739 [info ] [MainThread]: dbt version: 1.8.8
+[0m21:29:49.155239 [info ] [MainThread]: python version: 3.12.7
+[0m21:29:49.158208 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m21:29:49.160686 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m21:29:49.163023 [info ] [MainThread]: Using profiles dir at /root/.dbt
+[0m21:29:49.173530 [info ] [MainThread]: Using profiles.yml file at /root/.dbt/profiles.yml
+[0m21:29:49.190132 [info ] [MainThread]: Using dbt_project.yml file at /opt/airflow/dbt_project.yml
+[0m21:29:49.195543 [info ] [MainThread]: Configuration:
+[0m21:29:49.202718 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m21:29:49.206665 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:29:49.209729 [info ] [MainThread]: Required dependencies:
+[0m21:29:49.214999 [debug] [MainThread]: Executing "git --help"
+[0m21:29:49.221722 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m21:29:49.236712 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m21:29:49.239223 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m21:29:49.240733 [info ] [MainThread]: dbt looked for a profiles.yml file in /root/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:29:49.243050 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </opt/airflow/dbt_project.yml> not found
+
+[0m21:29:49.247606 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m21:29:49.255911 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.23721008, "process_user_time": 2.628824, "process_kernel_time": 0.464853, "process_mem_max_rss": "98024", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m21:29:49.258521 [debug] [MainThread]: Command `dbt debug` failed at 21:29:49.258276 after 0.24 seconds
+[0m21:29:49.261428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8e62bf20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8f2369c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78ad8f235820>]}
+[0m21:29:49.273520 [debug] [MainThread]: Flushing usage events
+[0m21:29:53.281320 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.

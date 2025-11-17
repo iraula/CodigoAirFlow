@@ -1,0 +1,33 @@
+docker run --rm apache/airflow:3.0.6 python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
+
+generas una llave key y colocar en
+AIRFLOW__CORE__FERNET_KEY
+
+
+
+----crear usuario adm
+
+docker exec -it airflow-airflow-apiserver-1 bash
+
+airflow users list
+
+airflow users create \
+  --username airflow \
+  --firstname Admin \
+  --lastname User \
+  --role Admin \
+  --email admin@example.com \
+  --password airflow
+
+
+
+--- para poder instalar librerias 
+# Dentro del contenedor, cambia de root a airflow
+su - airflow
+
+# Ahora instala con el usuario airflow
+pip install apache-airflow-providers-microsoft-mssql apache-airflow-providers-mongo
+
+# Salir
+exit
+exit

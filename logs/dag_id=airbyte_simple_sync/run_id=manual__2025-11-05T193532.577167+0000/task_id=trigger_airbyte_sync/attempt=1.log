@@ -1,0 +1,23 @@
+[2025-11-05T19:35:35.348+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-05T19:35:35.431+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T19:35:32.577167+00:00 [queued]>
+[2025-11-05T19:35:35.460+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T19:35:32.577167+00:00 [queued]>
+[2025-11-05T19:35:35.475+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-05T19:35:35.529+0000] {taskinstance.py:2889} INFO - Executing <Task(SimpleHttpOperator): trigger_airbyte_sync> on 2025-11-05 19:35:32.577167+00:00
+[2025-11-05T19:35:35.561+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_simple_sync', 'trigger_airbyte_sync', 'manual__2025-11-05T19:35:32.577167+00:00', '--job-id', '158', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmp50mmuded']
+[2025-11-05T19:35:35.572+0000] {standard_task_runner.py:105} INFO - Job 158: Subtask trigger_airbyte_sync
+[2025-11-05T19:35:35.558+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=118) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-05T19:35:35.576+0000] {standard_task_runner.py:72} INFO - Started process 119 to run task
+[2025-11-05T19:35:35.837+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T19:35:32.577167+00:00 [running]> on host a156e8c025d3
+[2025-11-05T19:35:36.120+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_simple_sync' AIRFLOW_CTX_TASK_ID='trigger_airbyte_sync' AIRFLOW_CTX_EXECUTION_DATE='2025-11-05T19:35:32.577167+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-05T19:35:32.577167+00:00'
+[2025-11-05T19:35:36.122+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-05T19:35:36.152+0000] {http.py:173} INFO - Calling HTTP method
+[2025-11-05T19:35:36.171+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T19:35:36.189+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T19:35:39.261+0000] {http.py:222} INFO - {"job":{"id":12,"configType":"sync","configId":"c92632ea-b740-40c2-8b86-f5ee7197ab8e","enabledStreams":[{"name":"ClientesPruebaRadar12","namespace":"dbo"}],"createdAt":1762371338,"updatedAt":1762371338,"status":"running"},"attempts":[{"attempt":{"id":0,"status":"running","createdAt":1762371338,"updatedAt":1762371338},"logs":{"logLines":[]}}]}
+[2025-11-05T19:35:39.365+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-05T19:35:39.366+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=airbyte_simple_sync, task_id=trigger_airbyte_sync, run_id=manual__2025-11-05T19:35:32.577167+00:00, execution_date=20251105T193532, start_date=20251105T193535, end_date=20251105T193539
+[2025-11-05T19:35:39.475+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-05T19:35:39.615+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-05T19:35:39.620+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

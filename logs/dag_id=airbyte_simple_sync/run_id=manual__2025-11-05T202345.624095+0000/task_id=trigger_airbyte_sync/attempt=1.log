@@ -1,0 +1,134 @@
+[2025-11-05T20:23:51.659+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-05T20:23:52.157+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T20:23:45.624095+00:00 [queued]>
+[2025-11-05T20:23:52.174+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T20:23:45.624095+00:00 [queued]>
+[2025-11-05T20:23:52.176+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-05T20:23:52.216+0000] {taskinstance.py:2889} INFO - Executing <Task(AirbyteTriggerSyncOperator): trigger_airbyte_sync> on 2025-11-05 20:23:45.624095+00:00
+[2025-11-05T20:23:52.251+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=43) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-05T20:23:52.257+0000] {standard_task_runner.py:72} INFO - Started process 44 to run task
+[2025-11-05T20:23:52.254+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_simple_sync', 'trigger_airbyte_sync', 'manual__2025-11-05T20:23:45.624095+00:00', '--job-id', '167', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmpn1jzj0ay']
+[2025-11-05T20:23:52.261+0000] {standard_task_runner.py:105} INFO - Job 167: Subtask trigger_airbyte_sync
+[2025-11-05T20:23:52.415+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_simple_sync.trigger_airbyte_sync manual__2025-11-05T20:23:45.624095+00:00 [running]> on host a156e8c025d3
+[2025-11-05T20:23:52.713+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_simple_sync' AIRFLOW_CTX_TASK_ID='trigger_airbyte_sync' AIRFLOW_CTX_EXECUTION_DATE='2025-11-05T20:23:45.624095+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-05T20:23:45.624095+00:00'
+[2025-11-05T20:23:52.716+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-05T20:23:52.772+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T20:23:52.849+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/hooks/airbyte.py", line 176, in submit_sync_connection
+    res = self.airbyte_api.jobs.create_job(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/jobs.py", line 102, in create_job
+    raise e
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/jobs.py", line 97, in create_job
+    req = self.sdk_configuration.get_hooks().before_request(BeforeRequestContext(hook_ctx), req)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/sdkhooks.py", line 41, in before_request
+    out = hook.before_request(hook_ctx, request)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/clientcredentials.py", line 59, in before_request
+    sess = self.do_token_request(credentials, self.get_scopes(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/clientcredentials.py", line 122, in do_token_request
+    raise Exception(
+Exception: Unexpected status code 404 from token endpoint
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/operators/airbyte.py", line 84, in execute
+    job_object = hook.submit_sync_connection(connection_id=self.connection_id)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/hooks/airbyte.py", line 185, in submit_sync_connection
+    raise AirflowException(e)
+airflow.exceptions.AirflowException: Unexpected status code 404 from token endpoint
+[2025-11-05T20:23:52.864+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=airbyte_simple_sync, task_id=trigger_airbyte_sync, run_id=manual__2025-11-05T20:23:45.624095+00:00, execution_date=20251105T202345, start_date=20251105T202352, end_date=20251105T202352
+[2025-11-05T20:23:52.891+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-05T20:23:52.892+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 167 for task trigger_airbyte_sync (Unexpected status code 404 from token endpoint; 44)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/hooks/airbyte.py", line 176, in submit_sync_connection
+    res = self.airbyte_api.jobs.create_job(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/jobs.py", line 102, in create_job
+    raise e
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/jobs.py", line 97, in create_job
+    req = self.sdk_configuration.get_hooks().before_request(BeforeRequestContext(hook_ctx), req)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/sdkhooks.py", line 41, in before_request
+    out = hook.before_request(hook_ctx, request)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/clientcredentials.py", line 59, in before_request
+    sess = self.do_token_request(credentials, self.get_scopes(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airbyte_api/_hooks/clientcredentials.py", line 122, in do_token_request
+    raise Exception(
+Exception: Unexpected status code 404 from token endpoint
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/operators/airbyte.py", line 84, in execute
+    job_object = hook.submit_sync_connection(connection_id=self.connection_id)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/airbyte/hooks/airbyte.py", line 185, in submit_sync_connection
+    raise AirflowException(e)
+airflow.exceptions.AirflowException: Unexpected status code 404 from token endpoint
+[2025-11-05T20:23:52.979+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-11-05T20:23:53.026+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-05T20:23:53.033+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

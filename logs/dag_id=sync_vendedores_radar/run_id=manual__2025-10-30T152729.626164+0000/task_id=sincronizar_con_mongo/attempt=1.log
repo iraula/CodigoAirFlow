@@ -1,0 +1,22 @@
+[2025-10-30T15:27:41.290+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-30T15:27:41.332+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sync_vendedores_radar.sincronizar_con_mongo manual__2025-10-30T15:27:29.626164+00:00 [queued]>
+[2025-10-30T15:27:41.348+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sync_vendedores_radar.sincronizar_con_mongo manual__2025-10-30T15:27:29.626164+00:00 [queued]>
+[2025-10-30T15:27:41.350+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2025-10-30T15:27:41.379+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): sincronizar_con_mongo> on 2025-10-30 15:27:29.626164+00:00
+[2025-10-30T15:27:41.409+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=62) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-30T15:27:41.415+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'sync_vendedores_radar', 'sincronizar_con_mongo', 'manual__2025-10-30T15:27:29.626164+00:00', '--job-id', '91', '--raw', '--subdir', 'DAGS_FOLDER/vendedor_sync_dag.py', '--cfg-path', '/tmp/tmpcwhgz3cg']
+[2025-10-30T15:27:41.417+0000] {standard_task_runner.py:72} INFO - Started process 63 to run task
+[2025-10-30T15:27:41.418+0000] {standard_task_runner.py:105} INFO - Job 91: Subtask sincronizar_con_mongo
+[2025-10-30T15:27:41.531+0000] {task_command.py:467} INFO - Running <TaskInstance: sync_vendedores_radar.sincronizar_con_mongo manual__2025-10-30T15:27:29.626164+00:00 [running]> on host 1a3072652575
+[2025-10-30T15:27:41.717+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='radar365' AIRFLOW_CTX_DAG_ID='sync_vendedores_radar' AIRFLOW_CTX_TASK_ID='sincronizar_con_mongo' AIRFLOW_CTX_EXECUTION_DATE='2025-10-30T15:27:29.626164+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-30T15:27:29.626164+00:00'
+[2025-10-30T15:27:41.719+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-30T15:27:41.856+0000] {base.py:84} INFO - Retrieving connection 'mongo_tradde_mixtos'
+[2025-10-30T15:27:41.917+0000] {logging_mixin.py:190} INFO - Insertados: 0, Actualizados: 0
+[2025-10-30T15:27:41.922+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-10-30T15:27:41.956+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-30T15:27:41.957+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=sync_vendedores_radar, task_id=sincronizar_con_mongo, run_id=manual__2025-10-30T15:27:29.626164+00:00, execution_date=20251030T152729, start_date=20251030T152741, end_date=20251030T152741
+[2025-10-30T15:27:42.047+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-30T15:27:42.086+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-30T15:27:42.091+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

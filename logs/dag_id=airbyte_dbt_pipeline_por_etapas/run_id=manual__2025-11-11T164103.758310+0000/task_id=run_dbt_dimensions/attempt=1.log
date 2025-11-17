@@ -1,0 +1,41 @@
+[2025-11-11T16:42:22.873+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-11T16:42:22.908+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T16:41:03.758310+00:00 [queued]>
+[2025-11-11T16:42:22.921+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T16:41:03.758310+00:00 [queued]>
+[2025-11-11T16:42:22.923+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-11T16:42:22.948+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): run_dbt_dimensions> on 2025-11-11 16:41:03.758310+00:00
+[2025-11-11T16:42:22.965+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1426) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-11T16:42:22.969+0000] {standard_task_runner.py:72} INFO - Started process 1427 to run task
+[2025-11-11T16:42:22.971+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_dbt_pipeline_por_etapas', 'run_dbt_dimensions', 'manual__2025-11-11T16:41:03.758310+00:00', '--job-id', '273', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmphwl7s8z6']
+[2025-11-11T16:42:22.974+0000] {standard_task_runner.py:105} INFO - Job 273: Subtask run_dbt_dimensions
+[2025-11-11T16:42:23.086+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T16:41:03.758310+00:00 [running]> on host a156e8c025d3
+[2025-11-11T16:42:23.250+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_dbt_pipeline_por_etapas' AIRFLOW_CTX_TASK_ID='run_dbt_dimensions' AIRFLOW_CTX_EXECUTION_DATE='2025-11-11T16:41:03.758310+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-11T16:41:03.758310+00:00'
+[2025-11-11T16:42:23.252+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-11T16:42:23.281+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-11-11T16:42:23.284+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/proyecto_dbt_clickhouse && dbt run --select dim --profiles-dir .']
+[2025-11-11T16:42:23.318+0000] {subprocess.py:99} INFO - Output:
+[2025-11-11T16:42:26.661+0000] {subprocess.py:106} INFO - [0m16:42:26  Running with dbt=1.8.8
+[2025-11-11T16:42:27.149+0000] {subprocess.py:106} INFO - [0m16:42:27  Registered adapter: clickhouse=1.8.3
+[2025-11-11T16:42:28.220+0000] {subprocess.py:106} INFO - [0m16:42:28  Found 7 models, 3 sources, 458 macros
+[2025-11-11T16:42:28.225+0000] {subprocess.py:106} INFO - [0m16:42:28
+[2025-11-11T16:42:29.478+0000] {subprocess.py:106} INFO - [0m16:42:29  Concurrency: 1 threads (target='dev')
+[2025-11-11T16:42:29.480+0000] {subprocess.py:106} INFO - [0m16:42:29
+[2025-11-11T16:42:29.488+0000] {subprocess.py:106} INFO - [0m16:42:29  1 of 3 START sql incremental model `default`.`dim_cliente` ..................... [RUN]
+[2025-11-11T16:42:30.081+0000] {subprocess.py:106} INFO - [0m16:42:30  1 of 3 OK created sql incremental model `default`.`dim_cliente` ................ [[32mOK[0m in 0.59s]
+[2025-11-11T16:42:30.087+0000] {subprocess.py:106} INFO - [0m16:42:30  2 of 3 START sql table model `default`.`dim_productos_linea` ................... [RUN]
+[2025-11-11T16:42:30.280+0000] {subprocess.py:106} INFO - [0m16:42:30  2 of 3 OK created sql table model `default`.`dim_productos_linea` .............. [[32mOK[0m in 0.19s]
+[2025-11-11T16:42:30.284+0000] {subprocess.py:106} INFO - [0m16:42:30  3 of 3 START sql table model `default`.`dim_productos_marca` ................... [RUN]
+[2025-11-11T16:42:30.430+0000] {subprocess.py:106} INFO - [0m16:42:30  3 of 3 OK created sql table model `default`.`dim_productos_marca` .............. [[32mOK[0m in 0.14s]
+[2025-11-11T16:42:30.449+0000] {subprocess.py:106} INFO - [0m16:42:30
+[2025-11-11T16:42:30.452+0000] {subprocess.py:106} INFO - [0m16:42:30  Finished running 1 incremental model, 2 table models in 0 hours 0 minutes and 2.22 seconds (2.22s).
+[2025-11-11T16:42:30.583+0000] {subprocess.py:106} INFO - [0m16:42:30
+[2025-11-11T16:42:30.585+0000] {subprocess.py:106} INFO - [0m16:42:30  [32mCompleted successfully[0m
+[2025-11-11T16:42:30.587+0000] {subprocess.py:106} INFO - [0m16:42:30
+[2025-11-11T16:42:30.588+0000] {subprocess.py:106} INFO - [0m16:42:30  Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+[2025-11-11T16:42:31.541+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-11-11T16:42:31.598+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-11T16:42:31.599+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=airbyte_dbt_pipeline_por_etapas, task_id=run_dbt_dimensions, run_id=manual__2025-11-11T16:41:03.758310+00:00, execution_date=20251111T164103, start_date=20251111T164222, end_date=20251111T164231
+[2025-11-11T16:42:31.682+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-11T16:42:31.728+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-11T16:42:31.732+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,12 @@
+clickhouse_project:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: default   # Aquí va el nombre de tu base de datos en ClickHouse
+      host: 192.168.2.40
+      port: 8123
+      user: default
+      password: svlinux
+      secure: False
+      verify: False

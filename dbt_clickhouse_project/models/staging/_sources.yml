@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: default
+    schema: default
+    tables:
+      - name: _airbyte_raw_TestAirClientesPruebaRadar12
+      - name: _airbyte_raw_TestAirradar_producto_linea
+        description: "Tabla raw generada por Airbyte con las líneas de producto"
+        columns:
+          - name: _airbyte_ab_id
+            description: "ID interno generado por Airbyte"
+          - name: _airbyte_data
+            description: "Columna JSON con los datos de la línea de producto"
+          - name: _airbyte_emitted_at
+            description: "Timestamp de cuando Airbyte envió el registro"
+      - name: _airbyte_raw_TestAirradar_producto_marca
+        description: "Tabla raw generada por Airbyte con las marcas de producto"
+        columns:
+          - name: _airbyte_ab_id
+            description: "ID interno generado por Airbyte"
+          - name: _airbyte_data
+            description: "Columna JSON con los datos de la marcas de producto"
+          - name: _airbyte_emitted_at
+            description: "Timestamp de cuando Airbyte envió el registro"   
+      - name: _airbyte_raw_TestAirradar_producto_proveedor
+        description: "Tabla raw generada por Airbyte con las proveedor de producto"
+        columns:
+          - name: _airbyte_ab_id
+            description: "ID interno generado por Airbyte"
+          - name: _airbyte_data
+            description: "Columna JSON con los datos de la proveedor de producto"
+          - name: _airbyte_emitted_at
+            description: "Timestamp de cuando Airbyte envió el registro"   
+      - name: _airbyte_raw_TestAirradar_producto
+        description: "Tabla raw generada por Airbyte con los productos"
+        columns:
+          - name: _airbyte_ab_id
+            description: "ID interno generado por Airbyte"
+          - name: _airbyte_data
+            description: "Columna JSON con los datos de producto"
+          - name: _airbyte_emitted_at
+            description: "Timestamp de cuando Airbyte envió el registro"   

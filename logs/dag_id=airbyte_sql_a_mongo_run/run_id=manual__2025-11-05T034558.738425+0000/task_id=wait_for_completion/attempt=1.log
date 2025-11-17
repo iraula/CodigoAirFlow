@@ -1,0 +1,36 @@
+[2025-11-05T03:57:13.562+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-05T03:57:13.824+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T03:45:58.738425+00:00 [queued]>
+[2025-11-05T03:57:13.862+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T03:45:58.738425+00:00 [queued]>
+[2025-11-05T03:57:13.893+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2025-11-05T03:57:14.141+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): wait_for_completion> on 2025-11-05 03:45:58.738425+00:00
+[2025-11-05T03:57:14.201+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=91) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-05T03:57:14.228+0000] {standard_task_runner.py:72} INFO - Started process 93 to run task
+[2025-11-05T03:57:14.258+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_sql_a_mongo_run', 'wait_for_completion', 'manual__2025-11-05T03:45:58.738425+00:00', '--job-id', '149', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmptcc78g_2']
+[2025-11-05T03:57:14.268+0000] {standard_task_runner.py:105} INFO - Job 149: Subtask wait_for_completion
+[2025-11-05T03:57:14.527+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_sql_a_mongo_run.wait_for_completion manual__2025-11-05T03:45:58.738425+00:00 [running]> on host a156e8c025d3
+[2025-11-05T03:57:14.863+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_sql_a_mongo_run' AIRFLOW_CTX_TASK_ID='wait_for_completion' AIRFLOW_CTX_EXECUTION_DATE='2025-11-05T03:45:58.738425+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-05T03:45:58.738425+00:00'
+[2025-11-05T03:57:14.872+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-05T03:57:14.999+0000] {logging_mixin.py:190} INFO - 🔍 Monitoreando Job ID: 8
+[2025-11-05T03:57:15.059+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:15.139+0000] {logging_mixin.py:190} INFO - 📊 Intento 1/120 - Estado: running
+[2025-11-05T03:57:20.164+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:20.192+0000] {logging_mixin.py:190} INFO - 📊 Intento 2/120 - Estado: running
+[2025-11-05T03:57:25.210+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:25.224+0000] {logging_mixin.py:190} INFO - 📊 Intento 3/120 - Estado: running
+[2025-11-05T03:57:30.239+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:30.302+0000] {logging_mixin.py:190} INFO - 📊 Intento 4/120 - Estado: running
+[2025-11-05T03:57:35.330+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:35.355+0000] {logging_mixin.py:190} INFO - 📊 Intento 5/120 - Estado: running
+[2025-11-05T03:57:40.402+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:40.431+0000] {logging_mixin.py:190} INFO - 📊 Intento 6/120 - Estado: running
+[2025-11-05T03:57:45.445+0000] {base.py:84} INFO - Retrieving connection 'airbyte_default'
+[2025-11-05T03:57:45.460+0000] {logging_mixin.py:190} INFO - 📊 Intento 7/120 - Estado: succeeded
+[2025-11-05T03:57:45.461+0000] {logging_mixin.py:190} INFO - ✅ ¡Job completado exitosamente!
+[2025-11-05T03:57:45.462+0000] {python.py:240} INFO - Done. Returned value was: {'status': 'success', 'job_id': 8, 'message': '¡Sincronización completada con éxito!'}
+[2025-11-05T03:57:45.509+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-05T03:57:45.510+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=airbyte_sql_a_mongo_run, task_id=wait_for_completion, run_id=manual__2025-11-05T03:45:58.738425+00:00, execution_date=20251105T034558, start_date=20251105T035713, end_date=20251105T035745
+[2025-11-05T03:57:45.597+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-05T03:57:45.631+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-05T03:57:45.634+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

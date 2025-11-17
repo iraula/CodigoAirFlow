@@ -1,0 +1,114 @@
+[2025-11-11T21:14:11.376+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-11T21:14:11.415+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T21:12:51.429615+00:00 [queued]>
+[2025-11-11T21:14:11.431+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T21:12:51.429615+00:00 [queued]>
+[2025-11-11T21:14:11.432+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-11T21:14:11.461+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): run_dbt_dimensions> on 2025-11-11 21:12:51.429615+00:00
+[2025-11-11T21:14:11.481+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1579) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-11T21:14:11.486+0000] {standard_task_runner.py:72} INFO - Started process 1580 to run task
+[2025-11-11T21:14:11.486+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_dbt_pipeline_por_etapas', 'run_dbt_dimensions', 'manual__2025-11-11T21:12:51.429615+00:00', '--job-id', '291', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmpkvl7cbgl']
+[2025-11-11T21:14:11.490+0000] {standard_task_runner.py:105} INFO - Job 291: Subtask run_dbt_dimensions
+[2025-11-11T21:14:11.613+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_dimensions manual__2025-11-11T21:12:51.429615+00:00 [running]> on host a156e8c025d3
+[2025-11-11T21:14:11.799+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_dbt_pipeline_por_etapas' AIRFLOW_CTX_TASK_ID='run_dbt_dimensions' AIRFLOW_CTX_EXECUTION_DATE='2025-11-11T21:12:51.429615+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-11T21:12:51.429615+00:00'
+[2025-11-11T21:14:11.802+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-11T21:14:11.838+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-11-11T21:14:11.842+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/proyecto_dbt_clickhouse && dbt run --select dim --profiles-dir .']
+[2025-11-11T21:14:11.888+0000] {subprocess.py:99} INFO - Output:
+[2025-11-11T21:14:15.005+0000] {subprocess.py:106} INFO - [0m21:14:15  Running with dbt=1.8.8
+[2025-11-11T21:14:15.500+0000] {subprocess.py:106} INFO - [0m21:14:15  Registered adapter: clickhouse=1.8.3
+[2025-11-11T21:14:16.820+0000] {subprocess.py:106} INFO - [0m21:14:16  Found 11 models, 5 sources, 458 macros
+[2025-11-11T21:14:16.826+0000] {subprocess.py:106} INFO - [0m21:14:16
+[2025-11-11T21:14:18.108+0000] {subprocess.py:106} INFO - [0m21:14:18  Concurrency: 1 threads (target='dev')
+[2025-11-11T21:14:18.110+0000] {subprocess.py:106} INFO - [0m21:14:18
+[2025-11-11T21:14:18.118+0000] {subprocess.py:106} INFO - [0m21:14:18  1 of 5 START sql incremental model `default`.`dim_cliente` ..................... [RUN]
+[2025-11-11T21:14:18.729+0000] {subprocess.py:106} INFO - [0m21:14:18  1 of 5 OK created sql incremental model `default`.`dim_cliente` ................ [[32mOK[0m in 0.61s]
+[2025-11-11T21:14:18.736+0000] {subprocess.py:106} INFO - [0m21:14:18  2 of 5 START sql table model `default`.`dim_productos_linea` ................... [RUN]
+[2025-11-11T21:14:18.914+0000] {subprocess.py:106} INFO - [0m21:14:18  2 of 5 OK created sql table model `default`.`dim_productos_linea` .............. [[32mOK[0m in 0.17s]
+[2025-11-11T21:14:18.920+0000] {subprocess.py:106} INFO - [0m21:14:18  3 of 5 START sql table model `default`.`dim_productos_marca` ................... [RUN]
+[2025-11-11T21:14:19.079+0000] {subprocess.py:106} INFO - [0m21:14:19  3 of 5 OK created sql table model `default`.`dim_productos_marca` .............. [[32mOK[0m in 0.16s]
+[2025-11-11T21:14:19.089+0000] {subprocess.py:106} INFO - [0m21:14:19  4 of 5 START sql table model `default`.`dim_productos_proveedor` ............... [RUN]
+[2025-11-11T21:14:19.280+0000] {subprocess.py:106} INFO - [0m21:14:19  4 of 5 OK created sql table model `default`.`dim_productos_proveedor` .......... [[32mOK[0m in 0.19s]
+[2025-11-11T21:14:19.286+0000] {subprocess.py:106} INFO - [0m21:14:19  5 of 5 START sql table model `default`.`dim_productos` ......................... [RUN]
+[2025-11-11T21:14:19.367+0000] {subprocess.py:106} INFO - [0m21:14:19  5 of 5 ERROR creating sql table model `default`.`dim_productos` ................ [[31mERROR[0m in 0.08s]
+[2025-11-11T21:14:19.377+0000] {subprocess.py:106} INFO - [0m21:14:19
+[2025-11-11T21:14:19.378+0000] {subprocess.py:106} INFO - [0m21:14:19  Finished running 1 incremental model, 4 table models in 0 hours 0 minutes and 2.55 seconds (2.55s).
+[2025-11-11T21:14:19.518+0000] {subprocess.py:106} INFO - [0m21:14:19
+[2025-11-11T21:14:19.520+0000] {subprocess.py:106} INFO - [0m21:14:19  [31mCompleted with 1 error and 0 warnings:[0m
+[2025-11-11T21:14:19.521+0000] {subprocess.py:106} INFO - [0m21:14:19
+[2025-11-11T21:14:19.524+0000] {subprocess.py:106} INFO - [0m21:14:19    Database Error in model dim_productos (models/dim/dim_productos.sql)
+[2025-11-11T21:14:19.525+0000] {subprocess.py:106} INFO -   Received ClickHouse exception, code: 207, server response: Code: 207. DB::Exception: JOIN  LEFT JOIN ... ON s.id_linea = l.id_vega ambiguous identifier 'id_vega'. In scope SELECT s.id_vega, s.cod_vega, s.producto, s.activo, l.sk_producto_linea AS sk_linea, m.sk_producto_marca AS sk_marca, p.sk_producto_proveedor AS sk_proveedor, s.fecha_carga, lower(hex(MD5(toString(id_vega)))) AS sk_producto FROM default.stg_productos AS s LEFT JOIN default.dim_productos_linea AS l ON s.id_linea = l.id_vega LEFT JOIN default.dim_productos_marca AS m ON s.id_marca = m.id_vega LEFT JOIN default.dim_productos_proveedor AS p ON s.id_proveedor = p.id_vega ORDER BY s.id_vega ASC. (AMBIGUOUS_IDENTIFIER) (version 24.12.1.1614 (official build)) (for url http://192.168.2.40:8123)
+[2025-11-11T21:14:19.526+0000] {subprocess.py:106} INFO - [0m21:14:19
+[2025-11-11T21:14:19.527+0000] {subprocess.py:106} INFO - [0m21:14:19  Done. PASS=4 WARN=0 ERROR=1 SKIP=0 TOTAL=5
+[2025-11-11T21:14:20.492+0000] {subprocess.py:110} INFO - Command exited with return code 1
+[2025-11-11T21:14:20.527+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-11-11T21:14:20.539+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=airbyte_dbt_pipeline_por_etapas, task_id=run_dbt_dimensions, run_id=manual__2025-11-11T21:12:51.429615+00:00, execution_date=20251111T211251, start_date=20251111T211411, end_date=20251111T211420
+[2025-11-11T21:14:20.574+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-11T21:14:20.576+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 291 for task run_dbt_dimensions (Bash command failed. The command returned a non-zero exit code 1.; 1580)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-11-11T21:14:20.663+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-11-11T21:14:20.726+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-11T21:14:20.730+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

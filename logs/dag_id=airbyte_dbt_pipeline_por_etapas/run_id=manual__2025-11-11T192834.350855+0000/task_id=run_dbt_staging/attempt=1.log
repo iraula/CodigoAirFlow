@@ -1,0 +1,43 @@
+[2025-11-11T19:29:24.928+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-11T19:29:24.979+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_staging manual__2025-11-11T19:28:34.350855+00:00 [queued]>
+[2025-11-11T19:29:24.996+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_staging manual__2025-11-11T19:28:34.350855+00:00 [queued]>
+[2025-11-11T19:29:24.998+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-11-11T19:29:25.030+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): run_dbt_staging> on 2025-11-11 19:28:34.350855+00:00
+[2025-11-11T19:29:25.049+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1457) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-11T19:29:25.057+0000] {standard_task_runner.py:72} INFO - Started process 1458 to run task
+[2025-11-11T19:29:25.054+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'airbyte_dbt_pipeline_por_etapas', 'run_dbt_staging', 'manual__2025-11-11T19:28:34.350855+00:00', '--job-id', '278', '--raw', '--subdir', 'DAGS_FOLDER/Dag_airbytes.py', '--cfg-path', '/tmp/tmp6n4k3fzp']
+[2025-11-11T19:29:25.060+0000] {standard_task_runner.py:105} INFO - Job 278: Subtask run_dbt_staging
+[2025-11-11T19:29:25.398+0000] {task_command.py:467} INFO - Running <TaskInstance: airbyte_dbt_pipeline_por_etapas.run_dbt_staging manual__2025-11-11T19:28:34.350855+00:00 [running]> on host a156e8c025d3
+[2025-11-11T19:29:25.593+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='airbyte_dbt_pipeline_por_etapas' AIRFLOW_CTX_TASK_ID='run_dbt_staging' AIRFLOW_CTX_EXECUTION_DATE='2025-11-11T19:28:34.350855+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-11T19:28:34.350855+00:00'
+[2025-11-11T19:29:25.595+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-11T19:29:25.625+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-11-11T19:29:25.629+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/proyecto_dbt_clickhouse && dbt run --select staging --profiles-dir .']
+[2025-11-11T19:29:25.662+0000] {subprocess.py:99} INFO - Output:
+[2025-11-11T19:29:30.632+0000] {subprocess.py:106} INFO - [0m19:29:30  Running with dbt=1.8.8
+[2025-11-11T19:29:31.342+0000] {subprocess.py:106} INFO - [0m19:29:31  Registered adapter: clickhouse=1.8.3
+[2025-11-11T19:29:33.237+0000] {subprocess.py:106} INFO - [0m19:29:33  Found 9 models, 4 sources, 458 macros
+[2025-11-11T19:29:33.243+0000] {subprocess.py:106} INFO - [0m19:29:33
+[2025-11-11T19:29:35.616+0000] {subprocess.py:106} INFO - [0m19:29:35  Concurrency: 1 threads (target='dev')
+[2025-11-11T19:29:35.618+0000] {subprocess.py:106} INFO - [0m19:29:35
+[2025-11-11T19:29:35.626+0000] {subprocess.py:106} INFO - [0m19:29:35  1 of 4 START sql view model `default`.`stg_clientes` ........................... [RUN]
+[2025-11-11T19:29:35.938+0000] {subprocess.py:106} INFO - [0m19:29:35  1 of 4 OK created sql view model `default`.`stg_clientes` ...................... [[32mOK[0m in 0.30s]
+[2025-11-11T19:29:35.949+0000] {subprocess.py:106} INFO - [0m19:29:35  2 of 4 START sql view model `default`.`stg_productos_linea` .................... [RUN]
+[2025-11-11T19:29:36.136+0000] {subprocess.py:106} INFO - [0m19:29:36  2 of 4 OK created sql view model `default`.`stg_productos_linea` ............... [[32mOK[0m in 0.18s]
+[2025-11-11T19:29:36.141+0000] {subprocess.py:106} INFO - [0m19:29:36  3 of 4 START sql view model `default`.`stg_productos_marca` .................... [RUN]
+[2025-11-11T19:29:36.320+0000] {subprocess.py:106} INFO - [0m19:29:36  3 of 4 OK created sql view model `default`.`stg_productos_marca` ............... [[32mOK[0m in 0.18s]
+[2025-11-11T19:29:36.326+0000] {subprocess.py:106} INFO - [0m19:29:36  4 of 4 START sql view model `default`.`stg_productos_proveedor` ................ [RUN]
+[2025-11-11T19:29:36.416+0000] {subprocess.py:106} INFO - [0m19:29:36  4 of 4 OK created sql view model `default`.`stg_productos_proveedor` ........... [[32mOK[0m in 0.09s]
+[2025-11-11T19:29:36.426+0000] {subprocess.py:106} INFO - [0m19:29:36
+[2025-11-11T19:29:36.428+0000] {subprocess.py:106} INFO - [0m19:29:36  Finished running 4 view models in 0 hours 0 minutes and 3.18 seconds (3.18s).
+[2025-11-11T19:29:36.590+0000] {subprocess.py:106} INFO - [0m19:29:36
+[2025-11-11T19:29:36.592+0000] {subprocess.py:106} INFO - [0m19:29:36  [32mCompleted successfully[0m
+[2025-11-11T19:29:36.594+0000] {subprocess.py:106} INFO - [0m19:29:36
+[2025-11-11T19:29:36.597+0000] {subprocess.py:106} INFO - [0m19:29:36  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 TOTAL=4
+[2025-11-11T19:29:41.290+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-11-11T19:29:41.391+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-11T19:29:41.393+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=airbyte_dbt_pipeline_por_etapas, task_id=run_dbt_staging, run_id=manual__2025-11-11T19:28:34.350855+00:00, execution_date=20251111T192834, start_date=20251111T192924, end_date=20251111T192941
+[2025-11-11T19:29:41.472+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-11T19:29:41.534+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-11T19:29:41.538+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
